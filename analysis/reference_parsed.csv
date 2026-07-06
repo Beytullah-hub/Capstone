@@ -1,0 +1,1001 @@
+document_id,title,kategori,subcat,content_len
+DOC000001,Yazilim Sorunu,Donanim,firmware_issue,435
+DOC000002,Tek Yonlu Ses,Sesli Arama,one_way_audio,468
+DOC000003,Kurulum Gecikmesi,Kurulum,delayed_installation,460
+DOC000004,Modem Arizasi,Donanim,router_malfunction,358
+DOC000005,eSIM Kurulumu,SIM ve Cihaz,esim_setup,398
+DOC000006,Bina Ici Kapsama,Kapsama Alani,indoor_coverage,369
+DOC000007,DNS Sorunu,Baglanti,dns_failure,357
+DOC000008,Kota Asimi,Mobil Internet,data_limit_exceeded,422
+DOC000009,Kota Asimi,Mobil Internet,data_limit_exceeded,425
+DOC000010,Kota Asimi,Mobil Internet,data_limit_exceeded,361
+DOC000011,Tasinma Talebi,Kurulum,relocation_request,426
+DOC000012,Roaming Ucretleri,Yurtdisi Kullanim,roaming_charges,466
+DOC000013,DNS Sorunu,Baglanti,dns_failure,394
+DOC000014,Tethering Sorunu,Mobil Internet,tethering_issue,411
+DOC000015,Kota Asimi,Mobil Internet,data_limit_exceeded,463
+DOC000016,Kota Asimi,Mobil Internet,data_limit_exceeded,450
+DOC000017,Roaming Ucretleri,Yurtdisi Kullanim,roaming_charges,391
+DOC000018,Modem Isinmasi,Donanim,modem_overheating,391
+DOC000019,Yazilim Sorunu,Donanim,firmware_issue,449
+DOC000020,Aralikli Kesinti,Baglanti,intermittent_outage,335
+DOC000021,Teknisyen Gelmedi,Kurulum,technician_no_show,422
+DOC000022,Tek Yonlu Ses,Sesli Arama,one_way_audio,452
+DOC000023,Zayif Sinyal,Kapsama Alani,weak_signal,431
+DOC000024,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,414
+DOC000025,Arizali Kablo,Donanim,faulty_cable,415
+DOC000026,Kurulum Gecikmesi,Kurulum,delayed_installation,358
+DOC000027,Zayif Sinyal,Kapsama Alani,weak_signal,452
+DOC000028,Roaming Aktivasyonu,Yurtdisi Kullanim,roaming_activation,418
+DOC000029,Arizali Kablo,Donanim,faulty_cable,383
+DOC000030,Roaming Aktivasyonu,Yurtdisi Kullanim,roaming_activation,488
+DOC000031,Kota Asimi,Mobil Internet,data_limit_exceeded,419
+DOC000032,Hasarli SIM,SIM ve Cihaz,sim_damaged,445
+DOC000033,Sinyal Yok,Kapsama Alani,no_signal,466
+DOC000034,Sesli Mesaj Sorunu,Sesli Arama,voicemail_issue,363
+DOC000035,Zayif Sinyal,Kapsama Alani,weak_signal,452
+DOC000036,Yavas Indirme,Hiz,slow_download,359
+DOC000037,Paket Uyusmazligi,Faturalandirma,plan_mismatch,381
+DOC000038,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,419
+DOC000039,Modem Isinmasi,Donanim,modem_overheating,393
+DOC000040,Mobil Internet Yok,Mobil Internet,no_data,452
+DOC000041,Hasarli SIM,SIM ve Cihaz,sim_damaged,374
+DOC000042,Tasinma Talebi,Kurulum,relocation_request,451
+DOC000043,Internet Yok,Baglanti,no_internet,407
+DOC000044,Hiz Kisitlamasi,Hiz,bandwidth_throttling,368
+DOC000045,Modem Isinmasi,Donanim,modem_overheating,456
+DOC000046,Paket Uyusmazligi,Faturalandirma,plan_mismatch,372
+DOC000047,DNS Sorunu,Baglanti,dns_failure,452
+DOC000048,Yavas Yukleme,Hiz,slow_upload,379
+DOC000049,Bina Ici Kapsama,Kapsama Alani,indoor_coverage,370
+DOC000050,Roaming Aktivasyonu,Yurtdisi Kullanim,roaming_activation,487
+DOC000051,DNS Sorunu,Baglanti,dns_failure,414
+DOC000052,eSIM Kurulumu,SIM ve Cihaz,esim_setup,400
+DOC000053,Modem Isinmasi,Donanim,modem_overheating,381
+DOC000054,Yavas Indirme,Hiz,slow_download,351
+DOC000055,Paket Uyusmazligi,Faturalandirma,plan_mismatch,418
+DOC000056,Paket Uyusmazligi,Faturalandirma,plan_mismatch,473
+DOC000057,Roaming Aktivasyonu,Yurtdisi Kullanim,roaming_activation,363
+DOC000058,Yavas Mobil Internet,Mobil Internet,slow_data,364
+DOC000059,Kurulum Gecikmesi,Kurulum,delayed_installation,438
+DOC000060,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,453
+DOC000061,DNS Sorunu,Baglanti,dns_failure,402
+DOC000062,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,379
+DOC000063,Fazla Ucretlendirme,Faturalandirma,overcharge,457
+DOC000064,Fazla Ucretlendirme,Faturalandirma,overcharge,473
+DOC000065,Hasarli SIM,SIM ve Cihaz,sim_damaged,357
+DOC000066,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,386
+DOC000067,eSIM Kurulumu,SIM ve Cihaz,esim_setup,367
+DOC000068,Roaming Aktivasyonu,Yurtdisi Kullanim,roaming_activation,471
+DOC000069,Cagri Dusmesi,Kapsama Alani,dropped_calls,366
+DOC000070,Kota Asimi,Mobil Internet,data_limit_exceeded,381
+DOC000071,Yavas Indirme,Hiz,slow_download,353
+DOC000072,Tasinma Talebi,Kurulum,relocation_request,394
+DOC000073,Aralikli Kesinti,Baglanti,intermittent_outage,468
+DOC000074,Hat Dusmesi,Baglanti,line_drop,415
+DOC000075,Fazla Ucretlendirme,Faturalandirma,overcharge,486
+DOC000076,Teknisyen Gelmedi,Kurulum,technician_no_show,351
+DOC000077,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,359
+DOC000078,Roaming Calismiyor,Yurtdisi Kullanim,roaming_not_working,379
+DOC000079,Modem Isinmasi,Donanim,modem_overheating,424
+DOC000080,Roaming Calismiyor,Yurtdisi Kullanim,roaming_not_working,400
+DOC000081,Hatali Kurulum,Kurulum,faulty_setup,369
+DOC000082,Kota Asimi,Mobil Internet,data_limit_exceeded,414
+DOC000083,Iade Talebi,Faturalandirma,refund_request,412
+DOC000084,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,434
+DOC000085,Hasarli SIM,SIM ve Cihaz,sim_damaged,389
+DOC000086,Roaming Aktivasyonu,Yurtdisi Kullanim,roaming_activation,407
+DOC000087,Yavas Yukleme,Hiz,slow_upload,354
+DOC000088,Cihaz Kilidi,SIM ve Cihaz,device_unlock,368
+DOC000089,Iade Talebi,Faturalandirma,refund_request,377
+DOC000090,Hasarli SIM,SIM ve Cihaz,sim_damaged,339
+DOC000091,Fazla Ucretlendirme,Faturalandirma,overcharge,477
+DOC000092,Roaming Ucretleri,Yurtdisi Kullanim,roaming_charges,473
+DOC000093,Iade Talebi,Faturalandirma,refund_request,459
+DOC000094,Roaming Aktivasyonu,Yurtdisi Kullanim,roaming_activation,459
+DOC000095,Paket Uyusmazligi,Faturalandirma,plan_mismatch,402
+DOC000096,Fazla Ucretlendirme,Faturalandirma,overcharge,452
+DOC000097,Sesli Mesaj Sorunu,Sesli Arama,voicemail_issue,377
+DOC000098,Arama Yapilamiyor,Sesli Arama,cannot_make_calls,373
+DOC000099,Tek Yonlu Ses,Sesli Arama,one_way_audio,423
+DOC000100,Modem Isinmasi,Donanim,modem_overheating,349
+DOC000101,eSIM Kurulumu,SIM ve Cihaz,esim_setup,422
+DOC000102,eSIM Kurulumu,SIM ve Cihaz,esim_setup,456
+DOC000103,Bina Ici Kapsama,Kapsama Alani,indoor_coverage,449
+DOC000104,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,499
+DOC000105,Zayif Sinyal,Kapsama Alani,weak_signal,440
+DOC000106,Internet Yok,Baglanti,no_internet,403
+DOC000107,Mobil Internet Yok,Mobil Internet,no_data,461
+DOC000108,Fazla Ucretlendirme,Faturalandirma,overcharge,462
+DOC000109,Yogun Saat Yavaslamasi,Hiz,peak_hour_slowdown,419
+DOC000110,Fazla Ucretlendirme,Faturalandirma,overcharge,461
+DOC000111,DNS Sorunu,Baglanti,dns_failure,435
+DOC000112,Hasarli SIM,SIM ve Cihaz,sim_damaged,403
+DOC000113,Cihaz Kilidi,SIM ve Cihaz,device_unlock,396
+DOC000114,Paket Uyusmazligi,Faturalandirma,plan_mismatch,415
+DOC000115,Hiz Kisitlamasi,Hiz,bandwidth_throttling,341
+DOC000116,Hatali Kurulum,Kurulum,faulty_setup,415
+DOC000117,Arama Yapilamiyor,Sesli Arama,cannot_make_calls,449
+DOC000118,Fazla Ucretlendirme,Faturalandirma,overcharge,390
+DOC000119,Iade Talebi,Faturalandirma,refund_request,463
+DOC000120,Hasarli SIM,SIM ve Cihaz,sim_damaged,393
+DOC000121,Yavas Mobil Internet,Mobil Internet,slow_data,430
+DOC000122,Paket Uyusmazligi,Faturalandirma,plan_mismatch,433
+DOC000123,Tethering Sorunu,Mobil Internet,tethering_issue,467
+DOC000124,eSIM Kurulumu,SIM ve Cihaz,esim_setup,434
+DOC000125,Yazilim Sorunu,Donanim,firmware_issue,378
+DOC000126,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,381
+DOC000127,Cihaz Kilidi,SIM ve Cihaz,device_unlock,438
+DOC000128,Iade Talebi,Faturalandirma,refund_request,353
+DOC000129,Modem Isinmasi,Donanim,modem_overheating,356
+DOC000130,Arama Yapilamiyor,Sesli Arama,cannot_make_calls,455
+DOC000131,Tek Yonlu Ses,Sesli Arama,one_way_audio,413
+DOC000132,Fazla Ucretlendirme,Faturalandirma,overcharge,425
+DOC000133,Roaming Ucretleri,Yurtdisi Kullanim,roaming_charges,430
+DOC000134,Zayif Sinyal,Kapsama Alani,weak_signal,453
+DOC000135,Roaming Ucretleri,Yurtdisi Kullanim,roaming_charges,428
+DOC000136,Roaming Ucretleri,Yurtdisi Kullanim,roaming_charges,388
+DOC000137,Modem Isinmasi,Donanim,modem_overheating,394
+DOC000138,Yazilim Sorunu,Donanim,firmware_issue,368
+DOC000139,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,405
+DOC000140,Iade Talebi,Faturalandirma,refund_request,414
+DOC000141,Paket Uyusmazligi,Faturalandirma,plan_mismatch,438
+DOC000142,Cihaz Kilidi,SIM ve Cihaz,device_unlock,469
+DOC000143,Tasinma Talebi,Kurulum,relocation_request,452
+DOC000144,Hiz Kisitlamasi,Hiz,bandwidth_throttling,355
+DOC000145,Ses Kalitesi,Sesli Arama,call_quality,385
+DOC000146,Modem Isinmasi,Donanim,modem_overheating,406
+DOC000147,Modem Isinmasi,Donanim,modem_overheating,391
+DOC000148,Fazla Ucretlendirme,Faturalandirma,overcharge,432
+DOC000149,Mobil Internet Yok,Mobil Internet,no_data,357
+DOC000150,Sinyal Yok,Kapsama Alani,no_signal,378
+DOC000151,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,351
+DOC000152,Aralikli Kesinti,Baglanti,intermittent_outage,341
+DOC000153,Yavas Yukleme,Hiz,slow_upload,415
+DOC000154,Roaming Ucretleri,Yurtdisi Kullanim,roaming_charges,381
+DOC000155,Cihaz Kilidi,SIM ve Cihaz,device_unlock,388
+DOC000156,Yazilim Sorunu,Donanim,firmware_issue,405
+DOC000157,Roaming Aktivasyonu,Yurtdisi Kullanim,roaming_activation,388
+DOC000158,Yogun Saat Yavaslamasi,Hiz,peak_hour_slowdown,455
+DOC000159,Hiz Kisitlamasi,Hiz,bandwidth_throttling,335
+DOC000160,Sinyal Yok,Kapsama Alani,no_signal,467
+DOC000161,DNS Sorunu,Baglanti,dns_failure,346
+DOC000162,Tasinma Talebi,Kurulum,relocation_request,417
+DOC000163,Yavas Yukleme,Hiz,slow_upload,335
+DOC000164,Iade Talebi,Faturalandirma,refund_request,378
+DOC000165,Bina Ici Kapsama,Kapsama Alani,indoor_coverage,381
+DOC000166,Aralikli Kesinti,Baglanti,intermittent_outage,425
+DOC000167,Tasinma Talebi,Kurulum,relocation_request,433
+DOC000168,Arizali Kablo,Donanim,faulty_cable,450
+DOC000169,Internet Yok,Baglanti,no_internet,399
+DOC000170,Zayif Sinyal,Kapsama Alani,weak_signal,434
+DOC000171,Hatali Kurulum,Kurulum,faulty_setup,339
+DOC000172,DNS Sorunu,Baglanti,dns_failure,354
+DOC000173,Roaming Calismiyor,Yurtdisi Kullanim,roaming_not_working,398
+DOC000174,Tethering Sorunu,Mobil Internet,tethering_issue,417
+DOC000175,Cagri Dusmesi,Kapsama Alani,dropped_calls,388
+DOC000176,Paket Uyusmazligi,Faturalandirma,plan_mismatch,358
+DOC000177,Modem Arizasi,Donanim,router_malfunction,446
+DOC000178,Zayif Sinyal,Kapsama Alani,weak_signal,337
+DOC000179,Bina Ici Kapsama,Kapsama Alani,indoor_coverage,428
+DOC000180,Kurulum Gecikmesi,Kurulum,delayed_installation,361
+DOC000181,Arama Yapilamiyor,Sesli Arama,cannot_make_calls,369
+DOC000182,Kota Asimi,Mobil Internet,data_limit_exceeded,468
+DOC000183,Ses Kalitesi,Sesli Arama,call_quality,418
+DOC000184,Cihaz Kilidi,SIM ve Cihaz,device_unlock,469
+DOC000185,Paket Uyusmazligi,Faturalandirma,plan_mismatch,468
+DOC000186,Paket Uyusmazligi,Faturalandirma,plan_mismatch,418
+DOC000187,Ses Kalitesi,Sesli Arama,call_quality,431
+DOC000188,eSIM Kurulumu,SIM ve Cihaz,esim_setup,455
+DOC000189,Fazla Ucretlendirme,Faturalandirma,overcharge,468
+DOC000190,Paket Uyusmazligi,Faturalandirma,plan_mismatch,395
+DOC000191,Ses Kalitesi,Sesli Arama,call_quality,424
+DOC000192,Iade Talebi,Faturalandirma,refund_request,425
+DOC000193,Roaming Calismiyor,Yurtdisi Kullanim,roaming_not_working,433
+DOC000194,Arama Yapilamiyor,Sesli Arama,cannot_make_calls,404
+DOC000195,Paket Uyusmazligi,Faturalandirma,plan_mismatch,441
+DOC000196,Arizali Kablo,Donanim,faulty_cable,456
+DOC000197,Yogun Saat Yavaslamasi,Hiz,peak_hour_slowdown,411
+DOC000198,eSIM Kurulumu,SIM ve Cihaz,esim_setup,394
+DOC000199,Hiz Kisitlamasi,Hiz,bandwidth_throttling,382
+DOC000200,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,420
+DOC000201,Bina Ici Kapsama,Kapsama Alani,indoor_coverage,440
+DOC000202,Roaming Ucretleri,Yurtdisi Kullanim,roaming_charges,432
+DOC000203,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,373
+DOC000204,Hasarli SIM,SIM ve Cihaz,sim_damaged,339
+DOC000205,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,475
+DOC000206,Bina Ici Kapsama,Kapsama Alani,indoor_coverage,363
+DOC000207,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,499
+DOC000208,Fazla Ucretlendirme,Faturalandirma,overcharge,384
+DOC000209,Cagri Dusmesi,Kapsama Alani,dropped_calls,418
+DOC000210,Fazla Ucretlendirme,Faturalandirma,overcharge,492
+DOC000211,Hat Dusmesi,Baglanti,line_drop,391
+DOC000212,Ses Kalitesi,Sesli Arama,call_quality,369
+DOC000213,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,376
+DOC000214,Hiz Kisitlamasi,Hiz,bandwidth_throttling,339
+DOC000215,Mobil Internet Yok,Mobil Internet,no_data,436
+DOC000216,Hasarli SIM,SIM ve Cihaz,sim_damaged,369
+DOC000217,Yogun Saat Yavaslamasi,Hiz,peak_hour_slowdown,431
+DOC000218,Kurulum Gecikmesi,Kurulum,delayed_installation,427
+DOC000219,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,454
+DOC000220,Hiz Kisitlamasi,Hiz,bandwidth_throttling,420
+DOC000221,Roaming Calismiyor,Yurtdisi Kullanim,roaming_not_working,443
+DOC000222,Cagri Dusmesi,Kapsama Alani,dropped_calls,437
+DOC000223,Yavas Indirme,Hiz,slow_download,364
+DOC000224,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,491
+DOC000225,eSIM Kurulumu,SIM ve Cihaz,esim_setup,406
+DOC000226,Tek Yonlu Ses,Sesli Arama,one_way_audio,418
+DOC000227,Ses Kalitesi,Sesli Arama,call_quality,417
+DOC000228,Hatali Kurulum,Kurulum,faulty_setup,466
+DOC000229,Sinyal Yok,Kapsama Alani,no_signal,384
+DOC000230,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,398
+DOC000231,Teknisyen Gelmedi,Kurulum,technician_no_show,467
+DOC000232,Aralikli Kesinti,Baglanti,intermittent_outage,362
+DOC000233,eSIM Kurulumu,SIM ve Cihaz,esim_setup,368
+DOC000234,Internet Yok,Baglanti,no_internet,353
+DOC000235,Paket Uyusmazligi,Faturalandirma,plan_mismatch,404
+DOC000236,Kurulum Gecikmesi,Kurulum,delayed_installation,409
+DOC000237,Hat Dusmesi,Baglanti,line_drop,458
+DOC000238,Arama Yapilamiyor,Sesli Arama,cannot_make_calls,398
+DOC000239,Cihaz Kilidi,SIM ve Cihaz,device_unlock,360
+DOC000240,Tasinma Talebi,Kurulum,relocation_request,378
+DOC000241,Fazla Ucretlendirme,Faturalandirma,overcharge,375
+DOC000242,Cagri Dusmesi,Kapsama Alani,dropped_calls,364
+DOC000243,Kota Asimi,Mobil Internet,data_limit_exceeded,412
+DOC000244,Yavas Yukleme,Hiz,slow_upload,338
+DOC000245,Hiz Kisitlamasi,Hiz,bandwidth_throttling,420
+DOC000246,Hiz Kisitlamasi,Hiz,bandwidth_throttling,413
+DOC000247,Fazla Ucretlendirme,Faturalandirma,overcharge,469
+DOC000248,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,435
+DOC000249,Paket Uyusmazligi,Faturalandirma,plan_mismatch,439
+DOC000250,Roaming Aktivasyonu,Yurtdisi Kullanim,roaming_activation,436
+DOC000251,Roaming Aktivasyonu,Yurtdisi Kullanim,roaming_activation,493
+DOC000252,eSIM Kurulumu,SIM ve Cihaz,esim_setup,397
+DOC000253,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,474
+DOC000254,Yavas Indirme,Hiz,slow_download,340
+DOC000255,Paket Uyusmazligi,Faturalandirma,plan_mismatch,467
+DOC000256,Internet Yok,Baglanti,no_internet,343
+DOC000257,Bina Ici Kapsama,Kapsama Alani,indoor_coverage,407
+DOC000258,Yogun Saat Yavaslamasi,Hiz,peak_hour_slowdown,451
+DOC000259,Arama Yapilamiyor,Sesli Arama,cannot_make_calls,376
+DOC000260,Aralikli Kesinti,Baglanti,intermittent_outage,458
+DOC000261,Yavas Yukleme,Hiz,slow_upload,357
+DOC000262,Tethering Sorunu,Mobil Internet,tethering_issue,470
+DOC000263,Hatali Kurulum,Kurulum,faulty_setup,472
+DOC000264,Ses Kalitesi,Sesli Arama,call_quality,391
+DOC000265,Fazla Ucretlendirme,Faturalandirma,overcharge,402
+DOC000266,Yavas Indirme,Hiz,slow_download,352
+DOC000267,Cihaz Kilidi,SIM ve Cihaz,device_unlock,365
+DOC000268,Teknisyen Gelmedi,Kurulum,technician_no_show,440
+DOC000269,Iade Talebi,Faturalandirma,refund_request,399
+DOC000270,Ses Kalitesi,Sesli Arama,call_quality,369
+DOC000271,Hat Dusmesi,Baglanti,line_drop,380
+DOC000272,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,437
+DOC000273,Arama Yapilamiyor,Sesli Arama,cannot_make_calls,356
+DOC000274,Hiz Kisitlamasi,Hiz,bandwidth_throttling,350
+DOC000275,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,408
+DOC000276,Yavas Indirme,Hiz,slow_download,450
+DOC000277,Arizali Kablo,Donanim,faulty_cable,356
+DOC000278,Iade Talebi,Faturalandirma,refund_request,439
+DOC000279,Arama Yapilamiyor,Sesli Arama,cannot_make_calls,359
+DOC000280,Zayif Sinyal,Kapsama Alani,weak_signal,365
+DOC000281,Iade Talebi,Faturalandirma,refund_request,461
+DOC000282,Arama Yapilamiyor,Sesli Arama,cannot_make_calls,415
+DOC000283,Hasarli SIM,SIM ve Cihaz,sim_damaged,443
+DOC000284,Hasarli SIM,SIM ve Cihaz,sim_damaged,381
+DOC000285,Arama Yapilamiyor,Sesli Arama,cannot_make_calls,459
+DOC000286,Arizali Kablo,Donanim,faulty_cable,440
+DOC000287,Yogun Saat Yavaslamasi,Hiz,peak_hour_slowdown,377
+DOC000288,Yavas Mobil Internet,Mobil Internet,slow_data,425
+DOC000289,Mobil Internet Yok,Mobil Internet,no_data,492
+DOC000290,Ses Kalitesi,Sesli Arama,call_quality,382
+DOC000291,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,382
+DOC000292,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,427
+DOC000293,DNS Sorunu,Baglanti,dns_failure,439
+DOC000294,Sinyal Yok,Kapsama Alani,no_signal,408
+DOC000295,Sinyal Yok,Kapsama Alani,no_signal,366
+DOC000296,Fazla Ucretlendirme,Faturalandirma,overcharge,398
+DOC000297,Sinyal Yok,Kapsama Alani,no_signal,404
+DOC000298,Paket Uyusmazligi,Faturalandirma,plan_mismatch,413
+DOC000299,Yavas Yukleme,Hiz,slow_upload,424
+DOC000300,Cagri Dusmesi,Kapsama Alani,dropped_calls,346
+DOC000301,Yavas Yukleme,Hiz,slow_upload,412
+DOC000302,Iade Talebi,Faturalandirma,refund_request,466
+DOC000303,Internet Yok,Baglanti,no_internet,438
+DOC000304,Yavas Yukleme,Hiz,slow_upload,394
+DOC000305,Arama Yapilamiyor,Sesli Arama,cannot_make_calls,404
+DOC000306,Hiz Kisitlamasi,Hiz,bandwidth_throttling,329
+DOC000307,Tasinma Talebi,Kurulum,relocation_request,432
+DOC000308,Modem Isinmasi,Donanim,modem_overheating,443
+DOC000309,Tasinma Talebi,Kurulum,relocation_request,484
+DOC000310,Modem Arizasi,Donanim,router_malfunction,439
+DOC000311,Hiz Kisitlamasi,Hiz,bandwidth_throttling,385
+DOC000312,Fazla Ucretlendirme,Faturalandirma,overcharge,467
+DOC000313,Tek Yonlu Ses,Sesli Arama,one_way_audio,457
+DOC000314,Zayif Sinyal,Kapsama Alani,weak_signal,469
+DOC000315,Teknisyen Gelmedi,Kurulum,technician_no_show,388
+DOC000316,Yavas Mobil Internet,Mobil Internet,slow_data,428
+DOC000317,Iade Talebi,Faturalandirma,refund_request,392
+DOC000318,Yazilim Sorunu,Donanim,firmware_issue,371
+DOC000319,eSIM Kurulumu,SIM ve Cihaz,esim_setup,398
+DOC000320,Cihaz Kilidi,SIM ve Cihaz,device_unlock,366
+DOC000321,Iade Talebi,Faturalandirma,refund_request,447
+DOC000322,eSIM Kurulumu,SIM ve Cihaz,esim_setup,414
+DOC000323,Iade Talebi,Faturalandirma,refund_request,477
+DOC000324,Roaming Calismiyor,Yurtdisi Kullanim,roaming_not_working,423
+DOC000325,Yogun Saat Yavaslamasi,Hiz,peak_hour_slowdown,459
+DOC000326,eSIM Kurulumu,SIM ve Cihaz,esim_setup,456
+DOC000327,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,400
+DOC000328,Tasinma Talebi,Kurulum,relocation_request,481
+DOC000329,DNS Sorunu,Baglanti,dns_failure,347
+DOC000330,Zayif Sinyal,Kapsama Alani,weak_signal,343
+DOC000331,Tasinma Talebi,Kurulum,relocation_request,374
+DOC000332,Hasarli SIM,SIM ve Cihaz,sim_damaged,450
+DOC000333,Yavas Mobil Internet,Mobil Internet,slow_data,442
+DOC000334,Cihaz Kilidi,SIM ve Cihaz,device_unlock,371
+DOC000335,Cihaz Kilidi,SIM ve Cihaz,device_unlock,447
+DOC000336,Yazilim Sorunu,Donanim,firmware_issue,469
+DOC000337,DNS Sorunu,Baglanti,dns_failure,447
+DOC000338,Teknisyen Gelmedi,Kurulum,technician_no_show,377
+DOC000339,Hiz Kisitlamasi,Hiz,bandwidth_throttling,371
+DOC000340,Sinyal Yok,Kapsama Alani,no_signal,484
+DOC000341,Fazla Ucretlendirme,Faturalandirma,overcharge,391
+DOC000342,Aralikli Kesinti,Baglanti,intermittent_outage,374
+DOC000343,Aralikli Kesinti,Baglanti,intermittent_outage,465
+DOC000344,Arama Yapilamiyor,Sesli Arama,cannot_make_calls,389
+DOC000345,Zayif Sinyal,Kapsama Alani,weak_signal,366
+DOC000346,Modem Isinmasi,Donanim,modem_overheating,431
+DOC000347,Bina Ici Kapsama,Kapsama Alani,indoor_coverage,423
+DOC000348,DNS Sorunu,Baglanti,dns_failure,366
+DOC000349,Modem Arizasi,Donanim,router_malfunction,449
+DOC000350,Tek Yonlu Ses,Sesli Arama,one_way_audio,452
+DOC000351,Tasinma Talebi,Kurulum,relocation_request,413
+DOC000352,Roaming Calismiyor,Yurtdisi Kullanim,roaming_not_working,352
+DOC000353,Iade Talebi,Faturalandirma,refund_request,456
+DOC000354,Hat Dusmesi,Baglanti,line_drop,460
+DOC000355,Iade Talebi,Faturalandirma,refund_request,366
+DOC000356,Hasarli SIM,SIM ve Cihaz,sim_damaged,393
+DOC000357,Teknisyen Gelmedi,Kurulum,technician_no_show,461
+DOC000358,Mobil Internet Yok,Mobil Internet,no_data,475
+DOC000359,Tek Yonlu Ses,Sesli Arama,one_way_audio,371
+DOC000360,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,467
+DOC000361,Modem Arizasi,Donanim,router_malfunction,455
+DOC000362,Arama Yapilamiyor,Sesli Arama,cannot_make_calls,362
+DOC000363,Hatali Kurulum,Kurulum,faulty_setup,366
+DOC000364,Mobil Internet Yok,Mobil Internet,no_data,438
+DOC000365,Yavas Indirme,Hiz,slow_download,449
+DOC000366,Yavas Mobil Internet,Mobil Internet,slow_data,385
+DOC000367,Sesli Mesaj Sorunu,Sesli Arama,voicemail_issue,455
+DOC000368,Roaming Ucretleri,Yurtdisi Kullanim,roaming_charges,470
+DOC000369,Hat Dusmesi,Baglanti,line_drop,325
+DOC000370,Arizali Kablo,Donanim,faulty_cable,339
+DOC000371,eSIM Kurulumu,SIM ve Cihaz,esim_setup,344
+DOC000372,Hiz Kisitlamasi,Hiz,bandwidth_throttling,381
+DOC000373,Sesli Mesaj Sorunu,Sesli Arama,voicemail_issue,488
+DOC000374,Aralikli Kesinti,Baglanti,intermittent_outage,342
+DOC000375,Yavas Mobil Internet,Mobil Internet,slow_data,384
+DOC000376,Modem Isinmasi,Donanim,modem_overheating,355
+DOC000377,Fazla Ucretlendirme,Faturalandirma,overcharge,469
+DOC000378,Yavas Yukleme,Hiz,slow_upload,444
+DOC000379,Zayif Sinyal,Kapsama Alani,weak_signal,454
+DOC000380,Iade Talebi,Faturalandirma,refund_request,455
+DOC000381,Ses Kalitesi,Sesli Arama,call_quality,423
+DOC000382,Yogun Saat Yavaslamasi,Hiz,peak_hour_slowdown,336
+DOC000383,Tek Yonlu Ses,Sesli Arama,one_way_audio,402
+DOC000384,Hiz Kisitlamasi,Hiz,bandwidth_throttling,437
+DOC000385,Hiz Kisitlamasi,Hiz,bandwidth_throttling,375
+DOC000386,Yavas Indirme,Hiz,slow_download,369
+DOC000387,Hiz Kisitlamasi,Hiz,bandwidth_throttling,446
+DOC000388,Roaming Ucretleri,Yurtdisi Kullanim,roaming_charges,394
+DOC000389,Cihaz Kilidi,SIM ve Cihaz,device_unlock,374
+DOC000390,Yavas Indirme,Hiz,slow_download,438
+DOC000391,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,390
+DOC000392,Internet Yok,Baglanti,no_internet,433
+DOC000393,Internet Yok,Baglanti,no_internet,380
+DOC000394,Fazla Ucretlendirme,Faturalandirma,overcharge,450
+DOC000395,Hiz Kisitlamasi,Hiz,bandwidth_throttling,454
+DOC000396,Internet Yok,Baglanti,no_internet,394
+DOC000397,Aralikli Kesinti,Baglanti,intermittent_outage,425
+DOC000398,Mobil Internet Yok,Mobil Internet,no_data,377
+DOC000399,Mobil Internet Yok,Mobil Internet,no_data,382
+DOC000400,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,470
+DOC000401,DNS Sorunu,Baglanti,dns_failure,360
+DOC000402,Internet Yok,Baglanti,no_internet,412
+DOC000403,Modem Arizasi,Donanim,router_malfunction,362
+DOC000404,Hasarli SIM,SIM ve Cihaz,sim_damaged,438
+DOC000405,Paket Uyusmazligi,Faturalandirma,plan_mismatch,450
+DOC000406,Hatali Kurulum,Kurulum,faulty_setup,342
+DOC000407,Arama Yapilamiyor,Sesli Arama,cannot_make_calls,387
+DOC000408,Sinyal Yok,Kapsama Alani,no_signal,457
+DOC000409,Hasarli SIM,SIM ve Cihaz,sim_damaged,352
+DOC000410,Roaming Calismiyor,Yurtdisi Kullanim,roaming_not_working,479
+DOC000411,Hiz Kisitlamasi,Hiz,bandwidth_throttling,360
+DOC000412,Yavas Mobil Internet,Mobil Internet,slow_data,358
+DOC000413,Yavas Indirme,Hiz,slow_download,404
+DOC000414,eSIM Kurulumu,SIM ve Cihaz,esim_setup,387
+DOC000415,Modem Arizasi,Donanim,router_malfunction,352
+DOC000416,Zayif Sinyal,Kapsama Alani,weak_signal,396
+DOC000417,Tasinma Talebi,Kurulum,relocation_request,462
+DOC000418,Roaming Ucretleri,Yurtdisi Kullanim,roaming_charges,415
+DOC000419,Modem Arizasi,Donanim,router_malfunction,446
+DOC000420,eSIM Kurulumu,SIM ve Cihaz,esim_setup,425
+DOC000421,Roaming Ucretleri,Yurtdisi Kullanim,roaming_charges,378
+DOC000422,Iade Talebi,Faturalandirma,refund_request,392
+DOC000423,Kota Asimi,Mobil Internet,data_limit_exceeded,368
+DOC000424,Aralikli Kesinti,Baglanti,intermittent_outage,349
+DOC000425,Yavas Mobil Internet,Mobil Internet,slow_data,357
+DOC000426,Roaming Calismiyor,Yurtdisi Kullanim,roaming_not_working,381
+DOC000427,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,406
+DOC000428,Sinyal Yok,Kapsama Alani,no_signal,393
+DOC000429,Arizali Kablo,Donanim,faulty_cable,402
+DOC000430,Iade Talebi,Faturalandirma,refund_request,389
+DOC000431,Teknisyen Gelmedi,Kurulum,technician_no_show,351
+DOC000432,Roaming Ucretleri,Yurtdisi Kullanim,roaming_charges,479
+DOC000433,Paket Uyusmazligi,Faturalandirma,plan_mismatch,462
+DOC000434,Paket Uyusmazligi,Faturalandirma,plan_mismatch,423
+DOC000435,Sinyal Yok,Kapsama Alani,no_signal,389
+DOC000436,Roaming Aktivasyonu,Yurtdisi Kullanim,roaming_activation,470
+DOC000437,Modem Isinmasi,Donanim,modem_overheating,467
+DOC000438,Fazla Ucretlendirme,Faturalandirma,overcharge,415
+DOC000439,Roaming Aktivasyonu,Yurtdisi Kullanim,roaming_activation,363
+DOC000440,Yazilim Sorunu,Donanim,firmware_issue,424
+DOC000441,Aralikli Kesinti,Baglanti,intermittent_outage,403
+DOC000442,Cagri Dusmesi,Kapsama Alani,dropped_calls,451
+DOC000443,Roaming Calismiyor,Yurtdisi Kullanim,roaming_not_working,404
+DOC000444,Fazla Ucretlendirme,Faturalandirma,overcharge,426
+DOC000445,Yogun Saat Yavaslamasi,Hiz,peak_hour_slowdown,401
+DOC000446,Kota Asimi,Mobil Internet,data_limit_exceeded,358
+DOC000447,Hatali Kurulum,Kurulum,faulty_setup,353
+DOC000448,Kurulum Gecikmesi,Kurulum,delayed_installation,336
+DOC000449,Sinyal Yok,Kapsama Alani,no_signal,366
+DOC000450,Modem Arizasi,Donanim,router_malfunction,444
+DOC000451,eSIM Kurulumu,SIM ve Cihaz,esim_setup,417
+DOC000452,Iade Talebi,Faturalandirma,refund_request,394
+DOC000453,Hat Dusmesi,Baglanti,line_drop,404
+DOC000454,Iade Talebi,Faturalandirma,refund_request,352
+DOC000455,Fazla Ucretlendirme,Faturalandirma,overcharge,373
+DOC000456,Sinyal Yok,Kapsama Alani,no_signal,473
+DOC000457,Arama Yapilamiyor,Sesli Arama,cannot_make_calls,426
+DOC000458,Teknisyen Gelmedi,Kurulum,technician_no_show,433
+DOC000459,Cihaz Kilidi,SIM ve Cihaz,device_unlock,373
+DOC000460,Cihaz Kilidi,SIM ve Cihaz,device_unlock,423
+DOC000461,Bina Ici Kapsama,Kapsama Alani,indoor_coverage,358
+DOC000462,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,350
+DOC000463,Ses Kalitesi,Sesli Arama,call_quality,421
+DOC000464,Tethering Sorunu,Mobil Internet,tethering_issue,434
+DOC000465,Iade Talebi,Faturalandirma,refund_request,411
+DOC000466,Iade Talebi,Faturalandirma,refund_request,372
+DOC000467,Tasinma Talebi,Kurulum,relocation_request,407
+DOC000468,Fazla Ucretlendirme,Faturalandirma,overcharge,482
+DOC000469,Tasinma Talebi,Kurulum,relocation_request,466
+DOC000470,Sinyal Yok,Kapsama Alani,no_signal,417
+DOC000471,DNS Sorunu,Baglanti,dns_failure,401
+DOC000472,Mobil Internet Yok,Mobil Internet,no_data,463
+DOC000473,Iade Talebi,Faturalandirma,refund_request,440
+DOC000474,Tasinma Talebi,Kurulum,relocation_request,406
+DOC000475,Paket Uyusmazligi,Faturalandirma,plan_mismatch,444
+DOC000476,Zayif Sinyal,Kapsama Alani,weak_signal,431
+DOC000477,Iade Talebi,Faturalandirma,refund_request,399
+DOC000478,Tasinma Talebi,Kurulum,relocation_request,374
+DOC000479,Arizali Kablo,Donanim,faulty_cable,421
+DOC000480,Kurulum Gecikmesi,Kurulum,delayed_installation,450
+DOC000481,Zayif Sinyal,Kapsama Alani,weak_signal,464
+DOC000482,Roaming Ucretleri,Yurtdisi Kullanim,roaming_charges,434
+DOC000483,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,369
+DOC000484,Fazla Ucretlendirme,Faturalandirma,overcharge,472
+DOC000485,Modem Isinmasi,Donanim,modem_overheating,417
+DOC000486,Paket Uyusmazligi,Faturalandirma,plan_mismatch,467
+DOC000487,Tasinma Talebi,Kurulum,relocation_request,413
+DOC000488,Arizali Kablo,Donanim,faulty_cable,419
+DOC000489,Hat Dusmesi,Baglanti,line_drop,393
+DOC000490,Cagri Dusmesi,Kapsama Alani,dropped_calls,362
+DOC000491,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,386
+DOC000492,Ses Kalitesi,Sesli Arama,call_quality,462
+DOC000493,Hatali Kurulum,Kurulum,faulty_setup,411
+DOC000494,Yazilim Sorunu,Donanim,firmware_issue,361
+DOC000495,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,484
+DOC000496,Yavas Indirme,Hiz,slow_download,453
+DOC000497,Internet Yok,Baglanti,no_internet,351
+DOC000498,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,387
+DOC000499,Yogun Saat Yavaslamasi,Hiz,peak_hour_slowdown,405
+DOC000500,Kota Asimi,Mobil Internet,data_limit_exceeded,352
+DOC000501,Yavas Mobil Internet,Mobil Internet,slow_data,418
+DOC000502,Yazilim Sorunu,Donanim,firmware_issue,356
+DOC000503,Sesli Mesaj Sorunu,Sesli Arama,voicemail_issue,445
+DOC000504,Iade Talebi,Faturalandirma,refund_request,440
+DOC000505,Kurulum Gecikmesi,Kurulum,delayed_installation,353
+DOC000506,Sinyal Yok,Kapsama Alani,no_signal,442
+DOC000507,Modem Arizasi,Donanim,router_malfunction,378
+DOC000508,Iade Talebi,Faturalandirma,refund_request,382
+DOC000509,Hat Dusmesi,Baglanti,line_drop,394
+DOC000510,Arama Yapilamiyor,Sesli Arama,cannot_make_calls,460
+DOC000511,Aralikli Kesinti,Baglanti,intermittent_outage,453
+DOC000512,Roaming Aktivasyonu,Yurtdisi Kullanim,roaming_activation,494
+DOC000513,Aralikli Kesinti,Baglanti,intermittent_outage,407
+DOC000514,Kurulum Gecikmesi,Kurulum,delayed_installation,440
+DOC000515,Cagri Dusmesi,Kapsama Alani,dropped_calls,345
+DOC000516,Sesli Mesaj Sorunu,Sesli Arama,voicemail_issue,353
+DOC000517,Yavas Mobil Internet,Mobil Internet,slow_data,437
+DOC000518,Mobil Internet Yok,Mobil Internet,no_data,370
+DOC000519,Arama Yapilamiyor,Sesli Arama,cannot_make_calls,346
+DOC000520,Cihaz Kilidi,SIM ve Cihaz,device_unlock,439
+DOC000521,Hiz Kisitlamasi,Hiz,bandwidth_throttling,398
+DOC000522,Hasarli SIM,SIM ve Cihaz,sim_damaged,386
+DOC000523,Arizali Kablo,Donanim,faulty_cable,470
+DOC000524,Fazla Ucretlendirme,Faturalandirma,overcharge,449
+DOC000525,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,388
+DOC000526,Paket Uyusmazligi,Faturalandirma,plan_mismatch,429
+DOC000527,Yavas Indirme,Hiz,slow_download,388
+DOC000528,Iade Talebi,Faturalandirma,refund_request,353
+DOC000529,Tasinma Talebi,Kurulum,relocation_request,356
+DOC000530,Mobil Internet Yok,Mobil Internet,no_data,405
+DOC000531,Tasinma Talebi,Kurulum,relocation_request,413
+DOC000532,Internet Yok,Baglanti,no_internet,338
+DOC000533,Zayif Sinyal,Kapsama Alani,weak_signal,357
+DOC000534,Yazilim Sorunu,Donanim,firmware_issue,453
+DOC000535,Tethering Sorunu,Mobil Internet,tethering_issue,448
+DOC000536,Hatali Kurulum,Kurulum,faulty_setup,337
+DOC000537,Cagri Dusmesi,Kapsama Alani,dropped_calls,385
+DOC000538,Hiz Kisitlamasi,Hiz,bandwidth_throttling,409
+DOC000539,Iade Talebi,Faturalandirma,refund_request,415
+DOC000540,Paket Uyusmazligi,Faturalandirma,plan_mismatch,454
+DOC000541,Roaming Calismiyor,Yurtdisi Kullanim,roaming_not_working,443
+DOC000542,Hat Dusmesi,Baglanti,line_drop,400
+DOC000543,Hasarli SIM,SIM ve Cihaz,sim_damaged,432
+DOC000544,Tethering Sorunu,Mobil Internet,tethering_issue,377
+DOC000545,Cihaz Kilidi,SIM ve Cihaz,device_unlock,425
+DOC000546,Kurulum Gecikmesi,Kurulum,delayed_installation,422
+DOC000547,Hat Dusmesi,Baglanti,line_drop,385
+DOC000548,Hasarli SIM,SIM ve Cihaz,sim_damaged,393
+DOC000549,Zayif Sinyal,Kapsama Alani,weak_signal,441
+DOC000550,Internet Yok,Baglanti,no_internet,368
+DOC000551,Fazla Ucretlendirme,Faturalandirma,overcharge,396
+DOC000552,Sinyal Yok,Kapsama Alani,no_signal,367
+DOC000553,Zayif Sinyal,Kapsama Alani,weak_signal,404
+DOC000554,Cihaz Kilidi,SIM ve Cihaz,device_unlock,422
+DOC000555,Fazla Ucretlendirme,Faturalandirma,overcharge,390
+DOC000556,Fazla Ucretlendirme,Faturalandirma,overcharge,410
+DOC000557,Tethering Sorunu,Mobil Internet,tethering_issue,394
+DOC000558,Sinyal Yok,Kapsama Alani,no_signal,484
+DOC000559,Modem Isinmasi,Donanim,modem_overheating,432
+DOC000560,Aralikli Kesinti,Baglanti,intermittent_outage,359
+DOC000561,Arizali Kablo,Donanim,faulty_cable,414
+DOC000562,eSIM Kurulumu,SIM ve Cihaz,esim_setup,428
+DOC000563,Tasinma Talebi,Kurulum,relocation_request,453
+DOC000564,Yavas Yukleme,Hiz,slow_upload,415
+DOC000565,Yazilim Sorunu,Donanim,firmware_issue,407
+DOC000566,Cagri Dusmesi,Kapsama Alani,dropped_calls,448
+DOC000567,Aralikli Kesinti,Baglanti,intermittent_outage,356
+DOC000568,Arizali Kablo,Donanim,faulty_cable,379
+DOC000569,Yavas Indirme,Hiz,slow_download,402
+DOC000570,Paket Uyusmazligi,Faturalandirma,plan_mismatch,497
+DOC000571,Yogun Saat Yavaslamasi,Hiz,peak_hour_slowdown,425
+DOC000572,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,411
+DOC000573,Paket Uyusmazligi,Faturalandirma,plan_mismatch,438
+DOC000574,Sesli Mesaj Sorunu,Sesli Arama,voicemail_issue,409
+DOC000575,Yazilim Sorunu,Donanim,firmware_issue,469
+DOC000576,Hiz Kisitlamasi,Hiz,bandwidth_throttling,421
+DOC000577,DNS Sorunu,Baglanti,dns_failure,470
+DOC000578,Yavas Indirme,Hiz,slow_download,402
+DOC000579,Roaming Ucretleri,Yurtdisi Kullanim,roaming_charges,459
+DOC000580,Sinyal Yok,Kapsama Alani,no_signal,423
+DOC000581,Modem Isinmasi,Donanim,modem_overheating,381
+DOC000582,Modem Isinmasi,Donanim,modem_overheating,419
+DOC000583,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,391
+DOC000584,Bina Ici Kapsama,Kapsama Alani,indoor_coverage,360
+DOC000585,Cihaz Kilidi,SIM ve Cihaz,device_unlock,372
+DOC000586,Paket Uyusmazligi,Faturalandirma,plan_mismatch,453
+DOC000587,Tasinma Talebi,Kurulum,relocation_request,417
+DOC000588,Ses Kalitesi,Sesli Arama,call_quality,433
+DOC000589,Bina Ici Kapsama,Kapsama Alani,indoor_coverage,431
+DOC000590,Arizali Kablo,Donanim,faulty_cable,473
+DOC000591,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,436
+DOC000592,Arizali Kablo,Donanim,faulty_cable,448
+DOC000593,Fazla Ucretlendirme,Faturalandirma,overcharge,437
+DOC000594,Modem Isinmasi,Donanim,modem_overheating,455
+DOC000595,Cagri Dusmesi,Kapsama Alani,dropped_calls,347
+DOC000596,Modem Isinmasi,Donanim,modem_overheating,464
+DOC000597,Modem Arizasi,Donanim,router_malfunction,412
+DOC000598,Arama Yapilamiyor,Sesli Arama,cannot_make_calls,441
+DOC000599,Tasinma Talebi,Kurulum,relocation_request,434
+DOC000600,Teknisyen Gelmedi,Kurulum,technician_no_show,389
+DOC000601,Yavas Yukleme,Hiz,slow_upload,417
+DOC000602,Yogun Saat Yavaslamasi,Hiz,peak_hour_slowdown,374
+DOC000603,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,386
+DOC000604,Paket Uyusmazligi,Faturalandirma,plan_mismatch,438
+DOC000605,DNS Sorunu,Baglanti,dns_failure,470
+DOC000606,Mobil Internet Yok,Mobil Internet,no_data,411
+DOC000607,Cihaz Kilidi,SIM ve Cihaz,device_unlock,413
+DOC000608,Zayif Sinyal,Kapsama Alani,weak_signal,363
+DOC000609,Sesli Mesaj Sorunu,Sesli Arama,voicemail_issue,385
+DOC000610,Teknisyen Gelmedi,Kurulum,technician_no_show,413
+DOC000611,Paket Uyusmazligi,Faturalandirma,plan_mismatch,381
+DOC000612,eSIM Kurulumu,SIM ve Cihaz,esim_setup,445
+DOC000613,Yogun Saat Yavaslamasi,Hiz,peak_hour_slowdown,402
+DOC000614,Modem Arizasi,Donanim,router_malfunction,453
+DOC000615,Roaming Ucretleri,Yurtdisi Kullanim,roaming_charges,482
+DOC000616,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,418
+DOC000617,Kurulum Gecikmesi,Kurulum,delayed_installation,441
+DOC000618,Arama Yapilamiyor,Sesli Arama,cannot_make_calls,378
+DOC000619,Cihaz Kilidi,SIM ve Cihaz,device_unlock,419
+DOC000620,eSIM Kurulumu,SIM ve Cihaz,esim_setup,377
+DOC000621,Paket Uyusmazligi,Faturalandirma,plan_mismatch,491
+DOC000622,Hat Dusmesi,Baglanti,line_drop,444
+DOC000623,DNS Sorunu,Baglanti,dns_failure,354
+DOC000624,Mobil Internet Yok,Mobil Internet,no_data,480
+DOC000625,Mobil Internet Yok,Mobil Internet,no_data,477
+DOC000626,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,362
+DOC000627,Hasarli SIM,SIM ve Cihaz,sim_damaged,375
+DOC000628,Cagri Dusmesi,Kapsama Alani,dropped_calls,431
+DOC000629,Paket Uyusmazligi,Faturalandirma,plan_mismatch,431
+DOC000630,Fazla Ucretlendirme,Faturalandirma,overcharge,423
+DOC000631,Internet Yok,Baglanti,no_internet,354
+DOC000632,Hatali Kurulum,Kurulum,faulty_setup,389
+DOC000633,Mobil Internet Yok,Mobil Internet,no_data,460
+DOC000634,Cihaz Kilidi,SIM ve Cihaz,device_unlock,368
+DOC000635,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,422
+DOC000636,Arama Yapilamiyor,Sesli Arama,cannot_make_calls,427
+DOC000637,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,440
+DOC000638,Internet Yok,Baglanti,no_internet,341
+DOC000639,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,385
+DOC000640,Arizali Kablo,Donanim,faulty_cable,344
+DOC000641,Paket Uyusmazligi,Faturalandirma,plan_mismatch,472
+DOC000642,Cagri Dusmesi,Kapsama Alani,dropped_calls,418
+DOC000643,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,345
+DOC000644,Yazilim Sorunu,Donanim,firmware_issue,409
+DOC000645,Sinyal Yok,Kapsama Alani,no_signal,437
+DOC000646,Yogun Saat Yavaslamasi,Hiz,peak_hour_slowdown,373
+DOC000647,Internet Yok,Baglanti,no_internet,340
+DOC000648,Bina Ici Kapsama,Kapsama Alani,indoor_coverage,468
+DOC000649,Hasarli SIM,SIM ve Cihaz,sim_damaged,392
+DOC000650,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,415
+DOC000651,Sinyal Yok,Kapsama Alani,no_signal,454
+DOC000652,Hatali Kurulum,Kurulum,faulty_setup,431
+DOC000653,Zayif Sinyal,Kapsama Alani,weak_signal,457
+DOC000654,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,362
+DOC000655,Modem Arizasi,Donanim,router_malfunction,335
+DOC000656,Teknisyen Gelmedi,Kurulum,technician_no_show,423
+DOC000657,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,480
+DOC000658,eSIM Kurulumu,SIM ve Cihaz,esim_setup,472
+DOC000659,Roaming Ucretleri,Yurtdisi Kullanim,roaming_charges,455
+DOC000660,Roaming Calismiyor,Yurtdisi Kullanim,roaming_not_working,455
+DOC000661,Internet Yok,Baglanti,no_internet,401
+DOC000662,Aralikli Kesinti,Baglanti,intermittent_outage,406
+DOC000663,Hatali Kurulum,Kurulum,faulty_setup,431
+DOC000664,Paket Uyusmazligi,Faturalandirma,plan_mismatch,417
+DOC000665,Tek Yonlu Ses,Sesli Arama,one_way_audio,368
+DOC000666,Kurulum Gecikmesi,Kurulum,delayed_installation,361
+DOC000667,Tek Yonlu Ses,Sesli Arama,one_way_audio,365
+DOC000668,eSIM Kurulumu,SIM ve Cihaz,esim_setup,452
+DOC000669,Teknisyen Gelmedi,Kurulum,technician_no_show,357
+DOC000670,Hasarli SIM,SIM ve Cihaz,sim_damaged,392
+DOC000671,Bina Ici Kapsama,Kapsama Alani,indoor_coverage,463
+DOC000672,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,348
+DOC000673,Hat Dusmesi,Baglanti,line_drop,438
+DOC000674,Hatali Kurulum,Kurulum,faulty_setup,412
+DOC000675,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,491
+DOC000676,Modem Isinmasi,Donanim,modem_overheating,431
+DOC000677,Mobil Internet Yok,Mobil Internet,no_data,418
+DOC000678,Sinyal Yok,Kapsama Alani,no_signal,386
+DOC000679,eSIM Kurulumu,SIM ve Cihaz,esim_setup,451
+DOC000680,Paket Uyusmazligi,Faturalandirma,plan_mismatch,441
+DOC000681,Teknisyen Gelmedi,Kurulum,technician_no_show,396
+DOC000682,Sinyal Yok,Kapsama Alani,no_signal,377
+DOC000683,Tasinma Talebi,Kurulum,relocation_request,416
+DOC000684,Yavas Indirme,Hiz,slow_download,379
+DOC000685,Kurulum Gecikmesi,Kurulum,delayed_installation,370
+DOC000686,Paket Uyusmazligi,Faturalandirma,plan_mismatch,396
+DOC000687,Tek Yonlu Ses,Sesli Arama,one_way_audio,470
+DOC000688,Hat Dusmesi,Baglanti,line_drop,419
+DOC000689,Kota Asimi,Mobil Internet,data_limit_exceeded,413
+DOC000690,Fazla Ucretlendirme,Faturalandirma,overcharge,429
+DOC000691,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,441
+DOC000692,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,347
+DOC000693,Yazilim Sorunu,Donanim,firmware_issue,396
+DOC000694,Tek Yonlu Ses,Sesli Arama,one_way_audio,376
+DOC000695,Yogun Saat Yavaslamasi,Hiz,peak_hour_slowdown,389
+DOC000696,Bina Ici Kapsama,Kapsama Alani,indoor_coverage,463
+DOC000697,Hasarli SIM,SIM ve Cihaz,sim_damaged,473
+DOC000698,Yavas Indirme,Hiz,slow_download,400
+DOC000699,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,470
+DOC000700,Paket Uyusmazligi,Faturalandirma,plan_mismatch,427
+DOC000701,Mobil Internet Yok,Mobil Internet,no_data,458
+DOC000702,Fazla Ucretlendirme,Faturalandirma,overcharge,479
+DOC000703,Kurulum Gecikmesi,Kurulum,delayed_installation,423
+DOC000704,Ses Kalitesi,Sesli Arama,call_quality,362
+DOC000705,Roaming Ucretleri,Yurtdisi Kullanim,roaming_charges,476
+DOC000706,Iade Talebi,Faturalandirma,refund_request,423
+DOC000707,Modem Arizasi,Donanim,router_malfunction,396
+DOC000708,Zayif Sinyal,Kapsama Alani,weak_signal,416
+DOC000709,Modem Isinmasi,Donanim,modem_overheating,387
+DOC000710,Fazla Ucretlendirme,Faturalandirma,overcharge,478
+DOC000711,eSIM Kurulumu,SIM ve Cihaz,esim_setup,405
+DOC000712,Bina Ici Kapsama,Kapsama Alani,indoor_coverage,419
+DOC000713,DNS Sorunu,Baglanti,dns_failure,414
+DOC000714,Roaming Calismiyor,Yurtdisi Kullanim,roaming_not_working,356
+DOC000715,Paket Uyusmazligi,Faturalandirma,plan_mismatch,465
+DOC000716,Fazla Ucretlendirme,Faturalandirma,overcharge,472
+DOC000717,Zayif Sinyal,Kapsama Alani,weak_signal,420
+DOC000718,Hiz Kisitlamasi,Hiz,bandwidth_throttling,435
+DOC000719,Mobil Internet Yok,Mobil Internet,no_data,451
+DOC000720,Yavas Yukleme,Hiz,slow_upload,408
+DOC000721,Cihaz Kilidi,SIM ve Cihaz,device_unlock,460
+DOC000722,Roaming Calismiyor,Yurtdisi Kullanim,roaming_not_working,432
+DOC000723,Yazilim Sorunu,Donanim,firmware_issue,458
+DOC000724,Modem Isinmasi,Donanim,modem_overheating,408
+DOC000725,Roaming Ucretleri,Yurtdisi Kullanim,roaming_charges,429
+DOC000726,Cihaz Kilidi,SIM ve Cihaz,device_unlock,466
+DOC000727,Hiz Kisitlamasi,Hiz,bandwidth_throttling,446
+DOC000728,Yavas Yukleme,Hiz,slow_upload,461
+DOC000729,Iade Talebi,Faturalandirma,refund_request,391
+DOC000730,Yavas Yukleme,Hiz,slow_upload,412
+DOC000731,Mobil Internet Yok,Mobil Internet,no_data,473
+DOC000732,DNS Sorunu,Baglanti,dns_failure,385
+DOC000733,Hiz Kisitlamasi,Hiz,bandwidth_throttling,347
+DOC000734,Yavas Indirme,Hiz,slow_download,438
+DOC000735,Fazla Ucretlendirme,Faturalandirma,overcharge,473
+DOC000736,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,348
+DOC000737,Aralikli Kesinti,Baglanti,intermittent_outage,412
+DOC000738,Roaming Ucretleri,Yurtdisi Kullanim,roaming_charges,389
+DOC000739,Paket Uyusmazligi,Faturalandirma,plan_mismatch,377
+DOC000740,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,376
+DOC000741,Hat Dusmesi,Baglanti,line_drop,421
+DOC000742,Yavas Yukleme,Hiz,slow_upload,425
+DOC000743,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,452
+DOC000744,Arama Yapilamiyor,Sesli Arama,cannot_make_calls,417
+DOC000745,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,356
+DOC000746,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,437
+DOC000747,Modem Isinmasi,Donanim,modem_overheating,373
+DOC000748,Yogun Saat Yavaslamasi,Hiz,peak_hour_slowdown,402
+DOC000749,Roaming Aktivasyonu,Yurtdisi Kullanim,roaming_activation,388
+DOC000750,Hiz Kisitlamasi,Hiz,bandwidth_throttling,380
+DOC000751,Zayif Sinyal,Kapsama Alani,weak_signal,441
+DOC000752,Tasinma Talebi,Kurulum,relocation_request,440
+DOC000753,Teknisyen Gelmedi,Kurulum,technician_no_show,348
+DOC000754,Ses Kalitesi,Sesli Arama,call_quality,392
+DOC000755,Hiz Kisitlamasi,Hiz,bandwidth_throttling,442
+DOC000756,Paket Uyusmazligi,Faturalandirma,plan_mismatch,440
+DOC000757,Modem Arizasi,Donanim,router_malfunction,437
+DOC000758,Hasarli SIM,SIM ve Cihaz,sim_damaged,449
+DOC000759,Cagri Dusmesi,Kapsama Alani,dropped_calls,424
+DOC000760,Tethering Sorunu,Mobil Internet,tethering_issue,364
+DOC000761,Paket Uyusmazligi,Faturalandirma,plan_mismatch,462
+DOC000762,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,464
+DOC000763,Sesli Mesaj Sorunu,Sesli Arama,voicemail_issue,372
+DOC000764,Roaming Calismiyor,Yurtdisi Kullanim,roaming_not_working,393
+DOC000765,Yogun Saat Yavaslamasi,Hiz,peak_hour_slowdown,338
+DOC000766,Hiz Kisitlamasi,Hiz,bandwidth_throttling,346
+DOC000767,Cihaz Kilidi,SIM ve Cihaz,device_unlock,367
+DOC000768,Hiz Kisitlamasi,Hiz,bandwidth_throttling,441
+DOC000769,Zayif Sinyal,Kapsama Alani,weak_signal,458
+DOC000770,Cagri Dusmesi,Kapsama Alani,dropped_calls,344
+DOC000771,Zayif Sinyal,Kapsama Alani,weak_signal,343
+DOC000772,Paket Uyusmazligi,Faturalandirma,plan_mismatch,380
+DOC000773,Yazilim Sorunu,Donanim,firmware_issue,424
+DOC000774,Paket Uyusmazligi,Faturalandirma,plan_mismatch,453
+DOC000775,Ses Kalitesi,Sesli Arama,call_quality,425
+DOC000776,Paket Uyusmazligi,Faturalandirma,plan_mismatch,471
+DOC000777,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,409
+DOC000778,Kurulum Gecikmesi,Kurulum,delayed_installation,464
+DOC000779,Yavas Indirme,Hiz,slow_download,390
+DOC000780,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,393
+DOC000781,Roaming Ucretleri,Yurtdisi Kullanim,roaming_charges,428
+DOC000782,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,487
+DOC000783,Iade Talebi,Faturalandirma,refund_request,466
+DOC000784,eSIM Kurulumu,SIM ve Cihaz,esim_setup,364
+DOC000785,Fazla Ucretlendirme,Faturalandirma,overcharge,375
+DOC000786,Yazilim Sorunu,Donanim,firmware_issue,374
+DOC000787,Hat Dusmesi,Baglanti,line_drop,374
+DOC000788,Zayif Sinyal,Kapsama Alani,weak_signal,459
+DOC000789,Yavas Yukleme,Hiz,slow_upload,357
+DOC000790,Mobil Internet Yok,Mobil Internet,no_data,457
+DOC000791,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,431
+DOC000792,Roaming Ucretleri,Yurtdisi Kullanim,roaming_charges,407
+DOC000793,Roaming Calismiyor,Yurtdisi Kullanim,roaming_not_working,445
+DOC000794,Zayif Sinyal,Kapsama Alani,weak_signal,367
+DOC000795,Modem Isinmasi,Donanim,modem_overheating,415
+DOC000796,Aralikli Kesinti,Baglanti,intermittent_outage,399
+DOC000797,Fazla Ucretlendirme,Faturalandirma,overcharge,437
+DOC000798,Roaming Calismiyor,Yurtdisi Kullanim,roaming_not_working,429
+DOC000799,Fazla Ucretlendirme,Faturalandirma,overcharge,395
+DOC000800,Hatali Kurulum,Kurulum,faulty_setup,451
+DOC000801,Kurulum Gecikmesi,Kurulum,delayed_installation,384
+DOC000802,Cagri Dusmesi,Kapsama Alani,dropped_calls,386
+DOC000803,Mobil Internet Yok,Mobil Internet,no_data,410
+DOC000804,Tethering Sorunu,Mobil Internet,tethering_issue,462
+DOC000805,Roaming Aktivasyonu,Yurtdisi Kullanim,roaming_activation,418
+DOC000806,Hiz Kisitlamasi,Hiz,bandwidth_throttling,434
+DOC000807,Hat Dusmesi,Baglanti,line_drop,399
+DOC000808,Yavas Mobil Internet,Mobil Internet,slow_data,419
+DOC000809,Ses Kalitesi,Sesli Arama,call_quality,416
+DOC000810,Arizali Kablo,Donanim,faulty_cable,406
+DOC000811,Ses Kalitesi,Sesli Arama,call_quality,474
+DOC000812,Ses Kalitesi,Sesli Arama,call_quality,370
+DOC000813,Roaming Ucretleri,Yurtdisi Kullanim,roaming_charges,403
+DOC000814,Iade Talebi,Faturalandirma,refund_request,374
+DOC000815,eSIM Kurulumu,SIM ve Cihaz,esim_setup,388
+DOC000816,Roaming Aktivasyonu,Yurtdisi Kullanim,roaming_activation,451
+DOC000817,Bina Ici Kapsama,Kapsama Alani,indoor_coverage,465
+DOC000818,Kota Asimi,Mobil Internet,data_limit_exceeded,461
+DOC000819,Iade Talebi,Faturalandirma,refund_request,421
+DOC000820,Fazla Ucretlendirme,Faturalandirma,overcharge,462
+DOC000821,Teknisyen Gelmedi,Kurulum,technician_no_show,447
+DOC000822,Cihaz Kilidi,SIM ve Cihaz,device_unlock,461
+DOC000823,Hasarli SIM,SIM ve Cihaz,sim_damaged,465
+DOC000824,Iade Talebi,Faturalandirma,refund_request,458
+DOC000825,Sesli Mesaj Sorunu,Sesli Arama,voicemail_issue,372
+DOC000826,Roaming Calismiyor,Yurtdisi Kullanim,roaming_not_working,371
+DOC000827,DNS Sorunu,Baglanti,dns_failure,435
+DOC000828,Modem Isinmasi,Donanim,modem_overheating,333
+DOC000829,Kota Asimi,Mobil Internet,data_limit_exceeded,359
+DOC000830,Yavas Indirme,Hiz,slow_download,362
+DOC000831,DNS Sorunu,Baglanti,dns_failure,369
+DOC000832,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,360
+DOC000833,Yavas Mobil Internet,Mobil Internet,slow_data,400
+DOC000834,Modem Isinmasi,Donanim,modem_overheating,386
+DOC000835,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,423
+DOC000836,Roaming Ucretleri,Yurtdisi Kullanim,roaming_charges,475
+DOC000837,Yogun Saat Yavaslamasi,Hiz,peak_hour_slowdown,447
+DOC000838,Roaming Aktivasyonu,Yurtdisi Kullanim,roaming_activation,374
+DOC000839,Arama Yapilamiyor,Sesli Arama,cannot_make_calls,370
+DOC000840,Tek Yonlu Ses,Sesli Arama,one_way_audio,449
+DOC000841,Bina Ici Kapsama,Kapsama Alani,indoor_coverage,464
+DOC000842,Arama Yapilamiyor,Sesli Arama,cannot_make_calls,415
+DOC000843,Teknisyen Gelmedi,Kurulum,technician_no_show,459
+DOC000844,Yavas Indirme,Hiz,slow_download,356
+DOC000845,Tek Yonlu Ses,Sesli Arama,one_way_audio,418
+DOC000846,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,456
+DOC000847,Aralikli Kesinti,Baglanti,intermittent_outage,356
+DOC000848,Roaming Ucretleri,Yurtdisi Kullanim,roaming_charges,439
+DOC000849,Iade Talebi,Faturalandirma,refund_request,427
+DOC000850,Hatali Kurulum,Kurulum,faulty_setup,443
+DOC000851,Kurulum Gecikmesi,Kurulum,delayed_installation,343
+DOC000852,Internet Yok,Baglanti,no_internet,351
+DOC000853,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,376
+DOC000854,Modem Arizasi,Donanim,router_malfunction,339
+DOC000855,Iade Talebi,Faturalandirma,refund_request,465
+DOC000856,Sinyal Yok,Kapsama Alani,no_signal,437
+DOC000857,Roaming Calismiyor,Yurtdisi Kullanim,roaming_not_working,387
+DOC000858,Tethering Sorunu,Mobil Internet,tethering_issue,393
+DOC000859,Cagri Dusmesi,Kapsama Alani,dropped_calls,418
+DOC000860,Teknisyen Gelmedi,Kurulum,technician_no_show,445
+DOC000861,Yavas Mobil Internet,Mobil Internet,slow_data,443
+DOC000862,Cihaz Kilidi,SIM ve Cihaz,device_unlock,361
+DOC000863,Modem Arizasi,Donanim,router_malfunction,455
+DOC000864,Tasinma Talebi,Kurulum,relocation_request,389
+DOC000865,Cihaz Kilidi,SIM ve Cihaz,device_unlock,350
+DOC000866,Roaming Aktivasyonu,Yurtdisi Kullanim,roaming_activation,476
+DOC000867,Sinyal Yok,Kapsama Alani,no_signal,461
+DOC000868,Yavas Indirme,Hiz,slow_download,399
+DOC000869,Roaming Aktivasyonu,Yurtdisi Kullanim,roaming_activation,367
+DOC000870,Tek Yonlu Ses,Sesli Arama,one_way_audio,424
+DOC000871,Internet Yok,Baglanti,no_internet,361
+DOC000872,Zayif Sinyal,Kapsama Alani,weak_signal,372
+DOC000873,Yogun Saat Yavaslamasi,Hiz,peak_hour_slowdown,469
+DOC000874,Yavas Indirme,Hiz,slow_download,432
+DOC000875,Fazla Ucretlendirme,Faturalandirma,overcharge,469
+DOC000876,Hat Dusmesi,Baglanti,line_drop,407
+DOC000877,Cagri Dusmesi,Kapsama Alani,dropped_calls,456
+DOC000878,Iade Talebi,Faturalandirma,refund_request,355
+DOC000879,Iade Talebi,Faturalandirma,refund_request,360
+DOC000880,Arizali Kablo,Donanim,faulty_cable,458
+DOC000881,Paket Uyusmazligi,Faturalandirma,plan_mismatch,474
+DOC000882,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,471
+DOC000883,Hat Dusmesi,Baglanti,line_drop,439
+DOC000884,eSIM Kurulumu,SIM ve Cihaz,esim_setup,398
+DOC000885,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,369
+DOC000886,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,386
+DOC000887,Internet Yok,Baglanti,no_internet,383
+DOC000888,Roaming Aktivasyonu,Yurtdisi Kullanim,roaming_activation,373
+DOC000889,Yogun Saat Yavaslamasi,Hiz,peak_hour_slowdown,451
+DOC000890,Tek Yonlu Ses,Sesli Arama,one_way_audio,429
+DOC000891,Modem Isinmasi,Donanim,modem_overheating,400
+DOC000892,Teknisyen Gelmedi,Kurulum,technician_no_show,330
+DOC000893,Arizali Kablo,Donanim,faulty_cable,382
+DOC000894,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,352
+DOC000895,Yazilim Sorunu,Donanim,firmware_issue,463
+DOC000896,Hatali Kurulum,Kurulum,faulty_setup,373
+DOC000897,Arizali Kablo,Donanim,faulty_cable,412
+DOC000898,Kota Asimi,Mobil Internet,data_limit_exceeded,379
+DOC000899,Sesli Mesaj Sorunu,Sesli Arama,voicemail_issue,424
+DOC000900,Hat Dusmesi,Baglanti,line_drop,355
+DOC000901,Aralikli Kesinti,Baglanti,intermittent_outage,453
+DOC000902,Hat Dusmesi,Baglanti,line_drop,349
+DOC000903,Hatali Kurulum,Kurulum,faulty_setup,415
+DOC000904,Tasinma Talebi,Kurulum,relocation_request,473
+DOC000905,Yavas Indirme,Hiz,slow_download,347
+DOC000906,Yazilim Sorunu,Donanim,firmware_issue,351
+DOC000907,Iade Talebi,Faturalandirma,refund_request,479
+DOC000908,Modem Arizasi,Donanim,router_malfunction,413
+DOC000909,Ses Kalitesi,Sesli Arama,call_quality,413
+DOC000910,Iade Talebi,Faturalandirma,refund_request,466
+DOC000911,Hatali Kurulum,Kurulum,faulty_setup,393
+DOC000912,Iade Talebi,Faturalandirma,refund_request,465
+DOC000913,Modem Arizasi,Donanim,router_malfunction,391
+DOC000914,Fazla Ucretlendirme,Faturalandirma,overcharge,437
+DOC000915,Yavas Yukleme,Hiz,slow_upload,355
+DOC000916,DNS Sorunu,Baglanti,dns_failure,434
+DOC000917,Paket Uyusmazligi,Faturalandirma,plan_mismatch,380
+DOC000918,Bina Ici Kapsama,Kapsama Alani,indoor_coverage,439
+DOC000919,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,389
+DOC000920,Fazla Ucretlendirme,Faturalandirma,overcharge,388
+DOC000921,Internet Yok,Baglanti,no_internet,407
+DOC000922,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,479
+DOC000923,DNS Sorunu,Baglanti,dns_failure,413
+DOC000924,Fazla Ucretlendirme,Faturalandirma,overcharge,412
+DOC000925,Tethering Sorunu,Mobil Internet,tethering_issue,367
+DOC000926,Ses Kalitesi,Sesli Arama,call_quality,340
+DOC000927,Arizali Kablo,Donanim,faulty_cable,407
+DOC000928,Sinyal Yok,Kapsama Alani,no_signal,417
+DOC000929,Kota Asimi,Mobil Internet,data_limit_exceeded,423
+DOC000930,Hatali Kurulum,Kurulum,faulty_setup,396
+DOC000931,Internet Yok,Baglanti,no_internet,440
+DOC000932,Hatali Kurulum,Kurulum,faulty_setup,381
+DOC000933,Roaming Calismiyor,Yurtdisi Kullanim,roaming_not_working,409
+DOC000934,Arizali Kablo,Donanim,faulty_cable,420
+DOC000935,Iade Talebi,Faturalandirma,refund_request,348
+DOC000936,Arama Yapilamiyor,Sesli Arama,cannot_make_calls,460
+DOC000937,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,430
+DOC000938,Sinyal Yok,Kapsama Alani,no_signal,477
+DOC000939,Roaming Aktivasyonu,Yurtdisi Kullanim,roaming_activation,461
+DOC000940,Bina Ici Kapsama,Kapsama Alani,indoor_coverage,444
+DOC000941,DNS Sorunu,Baglanti,dns_failure,366
+DOC000942,DNS Sorunu,Baglanti,dns_failure,444
+DOC000943,DNS Sorunu,Baglanti,dns_failure,359
+DOC000944,Yavas Mobil Internet,Mobil Internet,slow_data,445
+DOC000945,Teknisyen Gelmedi,Kurulum,technician_no_show,422
+DOC000946,Hasarli SIM,SIM ve Cihaz,sim_damaged,413
+DOC000947,Yogun Saat Yavaslamasi,Hiz,peak_hour_slowdown,404
+DOC000948,Yavas Indirme,Hiz,slow_download,359
+DOC000949,Arama Yapilamiyor,Sesli Arama,cannot_make_calls,377
+DOC000950,Internet Yok,Baglanti,no_internet,395
+DOC000951,Tek Yonlu Ses,Sesli Arama,one_way_audio,388
+DOC000952,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,385
+DOC000953,Yazilim Sorunu,Donanim,firmware_issue,385
+DOC000954,Iade Talebi,Faturalandirma,refund_request,347
+DOC000955,Hat Dusmesi,Baglanti,line_drop,402
+DOC000956,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,479
+DOC000957,Modem Arizasi,Donanim,router_malfunction,374
+DOC000958,Yavas Yukleme,Hiz,slow_upload,432
+DOC000959,Hiz Kisitlamasi,Hiz,bandwidth_throttling,335
+DOC000960,Tek Yonlu Ses,Sesli Arama,one_way_audio,456
+DOC000961,DNS Sorunu,Baglanti,dns_failure,397
+DOC000962,Ses Kalitesi,Sesli Arama,call_quality,453
+DOC000963,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,454
+DOC000964,Paket Uyusmazligi,Faturalandirma,plan_mismatch,377
+DOC000965,Modem Isinmasi,Donanim,modem_overheating,350
+DOC000966,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,446
+DOC000967,Modem Arizasi,Donanim,router_malfunction,435
+DOC000968,Sinyal Yok,Kapsama Alani,no_signal,461
+DOC000969,Roaming Calismiyor,Yurtdisi Kullanim,roaming_not_working,490
+DOC000970,Beklenmeyen Ucret,Faturalandirma,unexpected_fee,451
+DOC000971,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,460
+DOC000972,Iade Talebi,Faturalandirma,refund_request,378
+DOC000973,Hatali Kurulum,Kurulum,faulty_setup,379
+DOC000974,Teknisyen Gelmedi,Kurulum,technician_no_show,400
+DOC000975,Cagri Dusmesi,Kapsama Alani,dropped_calls,352
+DOC000976,Yavas Yukleme,Hiz,slow_upload,454
+DOC000977,Roaming Ucretleri,Yurtdisi Kullanim,roaming_charges,383
+DOC000978,Arama Yapilamiyor,Sesli Arama,cannot_make_calls,356
+DOC000979,Sesli Mesaj Sorunu,Sesli Arama,voicemail_issue,420
+DOC000980,Tek Yonlu Ses,Sesli Arama,one_way_audio,444
+DOC000981,Hiz Kisitlamasi,Hiz,bandwidth_throttling,387
+DOC000982,Teknisyen Gelmedi,Kurulum,technician_no_show,459
+DOC000983,Kota Asimi,Mobil Internet,data_limit_exceeded,457
+DOC000984,Sinyal Yok,Kapsama Alani,no_signal,416
+DOC000985,Modem Isinmasi,Donanim,modem_overheating,381
+DOC000986,Kurulum Gecikmesi,Kurulum,delayed_installation,424
+DOC000987,Fazla Ucretlendirme,Faturalandirma,overcharge,362
+DOC000988,Tethering Sorunu,Mobil Internet,tethering_issue,481
+DOC000989,Teknisyen Gelmedi,Kurulum,technician_no_show,413
+DOC000990,Yavas Yukleme,Hiz,slow_upload,463
+DOC000991,Arizali Kablo,Donanim,faulty_cable,392
+DOC000992,Hiz Kisitlamasi,Hiz,bandwidth_throttling,398
+DOC000993,SIM Aktivasyonu,SIM ve Cihaz,sim_activation,429
+DOC000994,Yavas Indirme,Hiz,slow_download,324
+DOC000995,Arama Yapilamiyor,Sesli Arama,cannot_make_calls,390
+DOC000996,Paket Uyusmazligi,Faturalandirma,plan_mismatch,488
+DOC000997,Arama Yapilamiyor,Sesli Arama,cannot_make_calls,399
+DOC000998,Roaming Calismiyor,Yurtdisi Kullanim,roaming_not_working,428
+DOC000999,Yavas Yukleme,Hiz,slow_upload,427
+DOC001000,Sesli Mesaj Sorunu,Sesli Arama,voicemail_issue,468

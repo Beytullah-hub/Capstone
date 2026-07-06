@@ -1,0 +1,118 @@
+sub,paraphrase
+unexpected_fee,"Bu neyin faturası böyle? Ekstra bir para kesmişsiniz, açıklama da yok! Saçmalık!"
+unexpected_fee,"Faturama bakınca şaşırdım, normalde ödediğimden farklı bir tutar var. Ne olduğunu anlayamadım, kontrol edebilir misiniz?"
+unexpected_fee,"Selamlar, faturamı incelerken garip bir durumla karşılaştım. Normalde aylık paketim x TL iken bu ay y TL gibi bir tutar gelmiş. Detaylara baktım ama 'diğer hizmetler' gibi bir kalem altında ne olduğunu anlamadığım bir ek ücret var. Bu konuda bilgilendirmenizi ve neden böyle bir tutarın yansıtıldığını açıklamanızı rica ediyorum. Önceden böyle bir şey olmamıştı."
+plan_mismatch,Hattım hangi pakette görünüyo? Benimkiyle alakası yok faturanın! Yanlışlık var!
+plan_mismatch,Faturamdaki paket bilgisiyle benim kullandığım paket uyuşmuyor. Lütfen kontrol edip düzeltir misiniz?
+plan_mismatch,"İyi günler, paketimin adı 'Mega Her Yöne 20GB' iken, son gelen faturada 'Ekstra Sınırsız Konuşma' gibi alakam olmayan başka bir paketin adı yazıyor. Bu durum hem kafamı karıştırdı hem de yanlış bir tarife üzerinden ücretlendiriliyor muyum diye düşündürdü. Abone olduğum tarifenin doğru yansıtılmasını talep ediyorum."
+overcharge,"Yine mi fazla para kesmişsiniz! Ben bu kadar ödemiyorum, düzelttirin hemen!"
+overcharge,"Bu ayki faturam normalden çok yüksek geldi. Kullandığım paketle alakasız bir tutar var, fazla ücretlendirme yapılmış gibi duruyor."
+overcharge,"Merhaba, aylık tarifem 100 TL iken, bu ay bana 175 TL'lik bir fatura gelmiş. Herhangi bir ek kullanım ya da paket değişikliği yapmadım. Anlaştığımız tutarın çok üzerinde bir meblağ kesilmiş, bu durumun acilen incelenmesini ve fazla kesilen tutarın düzeltilmesini istiyorum."
+refund_request,"Geçen ay iki kere para çektiniz, geri verin paramı!"
+refund_request,Hesabımdan geçen ay iki kez ödeme alındığını fark ettim. Fazla alınan ücretin iadesini rica ediyorum.
+refund_request,"İyi günler, banka hesap dökümümü kontrol ettiğimde, geçen ayki faturamın iki farklı tarihte iki kez ödendiğini gördüm. Sanırım sistemde bir hata olmuş. Fazladan yapılan 120 TL'lik ödemenin tarafıma en kısa sürede iade edilmesini talep ediyorum. Dekontları da gerekirse gönderebilirim."
+tethering_issue,"Telefonu hotspot yapamıyorum, interneti paylaşmıyor. Bu ne iş?"
+tethering_issue,Telefonumdan internet paylaşımı yapamıyorum. Bağlantı bir türlü açılmıyor ya da başka cihazlar görmüyor.
+tethering_issue,"Merhaba, bilgisayarımda internete girmek için telefonumun mobil erişim noktasını kullanmaya çalışıyorum ama bir türlü bağlanmıyor. Hotspot özelliğini açtığımda diğer cihazlar ağı görmüyor ya da görse bile bağlantı kurulamıyor. Daha önce sorunsuz çalışıyordu, acaba bir ayar mı değişti yoksa operatörden kaynaklı bir kısıtlama mı var? Bu konuda yardımcı olabilir misiniz?"
+data_limit_exceeded,"Daha kotamı bitirmedim ki, neden internetim kesildi şimdi?"
+data_limit_exceeded,"Paketimdeki internet hakkım bitmediği halde mobil verim durduruldu. Kalan kotamı kontrol ettim, daha var."
+data_limit_exceeded,"İyi günler, paketimde 15 GB internet hakkım var ve uygulama üzerinden kontrol ettiğimde hala 5 GB'ın üzerinde internetim olduğunu görüyorum. Ancak buna rağmen mobil verim tamamen kesildi ve internete giremiyorum. Bu durumun bir hata olduğunu düşünüyorum, lütfen kontrol edip internetimi tekrar aktif hale getirir misiniz?"
+no_data,"İnternetim hiç yok, açılmıyor sayfalar. Bu ne rezillik ya!"
+no_data,"Mobil verim çalışmıyor, hiçbir siteye giremiyorum. Ayarları kontrol ettim ama sorun yok gibi."
+no_data,"Sabah kalktım, telefonumda internet bir türlü açılmıyor. Mobil veriyi açıyorum, kapıyorum, telefonumu yeniden başlattım, ayarları kontrol ettim, her şeyi denedim ama hala hiçbir uygulamaya ya da siteye giremiyorum. Sanki hiç internetim yokmuş gibi, yardımcı olabilecek misiniz?"
+slow_data,"İnternet berbat, sürünüyor resmen. Açılmıyor hiçbir şey!"
+slow_data,"Mobil internetim çok yavaşladı, sayfalar bile açılmakta zorlanıyor. Eskiden böyle değildi."
+slow_data,"Son birkaç gündür mobil internetim inanılmaz derecede yavaş çalışıyor. Hatta bazen hiç açılmıyor diyebilirim. Sosyal medyada gezinmek veya bir haber sitesine girmek bile işkenceye dönüştü. Hız testi yaptım, çok düşük çıktı. Acaba bölgede bir sorun mu var yoksa genel bir yavaşlama mı yaşıyorum? Lütfen bu durumu düzeltmenizi rica ediyorum, kullanımı çok etkiliyor."
+no_signal,"Hiç çekmiyor telefonum, şebeke yok diyor. Ne yapcam ben şimdi?"
+no_signal,"Telefonumda hiç şebeke sinyali yok. Acil arama bile yapamıyorum, sürekli 'şebeke yok' uyarısı veriyor."
+no_signal,"Merhaba, bugün sabahtan beri telefonumda hiç çekim gücü yok. Ekranın sol üst köşesinde 'servis yok' veya 'şebeke yok' yazıyor. Ne arama yapabiliyorum ne de aranabiliyorum. Cihazımı yeniden başlattım, SIM kartı çıkarıp taktım ama bir değişiklik olmadı. Sanki hiç operatörüm yokmuş gibi hissediyorum. Bölgede bir sorun mu var yoksa hatla mı ilgili bir problem yaşıyorum?"
+weak_signal,"Sinyal hep tek çubuk, çekmiyo doğru düzgün. Böyle olmaz ki!"
+weak_signal,Telefonumun sinyal gücü çok zayıf. Sürekli tek diş çekiyor ve bu yüzden aramalarım kesiliyor.
+weak_signal,Son zamanlarda telefonumun çekim gücü inanılmaz derecede düştü. Genelde full çeken yerlerde bile sadece bir ya da iki çubuk gösteriyor. Bu durum özellikle aramalar sırasında çok can sıkıcı oluyor çünkü ses kesiliyor veya görüşme kendiliğinden kapanıyor. Hız testi yaptığımda da internetin bu yüzden çok yavaşladığını görüyorum. Bu zayıf sinyal sorununun bir an önce çözülmesini rica ediyorum.
+dropped_calls,"Arıyorum arıyorum, çat diye kapanıyor telefon. Ne bu ya?!"
+dropped_calls,Telefon görüşmeleri yaparken aramalarım sürekli kesiliyor. Neredeyse her görüşmede aynı şeyi yaşıyorum.
+dropped_calls,"Merhaba, son birkaç gündür telefon görüşmelerim sırasında inanılmaz sorun yaşıyorum. Biriyle konuşurken durduk yere hat kesiliyor ve aramalarım düşüyor. Bu durum gün içinde defalarca tekrarlanıyor ve önemli görüşmelerimi bile yarıda bırakmak zorunda kalıyorum. Hem iş hem de özel hayatımı olumsuz etkiliyor. Bu sorunun neden kaynaklandığını ve nasıl çözüleceğini öğrenmek istiyorum."
+indoor_coverage,"Evde hiç çekmiyor telefon, iş yerinde de aynı. Dışarı çıkmadan konuşamıyorum!"
+indoor_coverage,"Evimin içinde veya iş yerimde telefonumun sinyal gücü çok kötü. Neredeyse hiç çekmiyor, dışarıya çıkmak zorunda kalıyorum konuşmak için."
+indoor_coverage,"İyi günler, dışarıda telefonum gayet iyi çekerken, özellikle evimin içinde ve iş yerimde sinyal seviyesi sıfıra iniyor. Bu yüzden içeride ne arama yapabiliyorum ne de gelen aramaları alabiliyorum, internet de zaten yok denecek kadar az. Bu durum günlük hayatımı çok zorlaştırıyor. İç mekan çekim gücünün artırılması için bir çözümünüz var mı acaba?"
+cannot_make_calls,"Telefonumdan kimseyi arayamıyorum, çağrı gitmiyor! Çıldırcam!"
+cannot_make_calls,Telefonumdan hiçbir numarayı çeviremiyorum. Arama yapmaya çalıştığımda hemen düşüyor ya da 'çağrı sonlandırıldı' diyor.
+cannot_make_calls,"Merhaba, dün akşamdan beri telefonumdan kimseyi arayamıyorum. Kendi numaramı, başka operatördeki bir numarayı ya da müşteri hizmetlerini aramayı denedim, hiçbirinde çağrı başlamıyor, direkt düşüyor veya hata veriyor. Gelen aramaları alabiliyorum ama dışarı arama yapamıyorum. Bu durumun acilen düzeltilmesi gerekiyor, iletişim kuramıyorum."
+one_way_audio,"Alo diyorum, sesim gidiyo ama ben kimseyi duymuyorum ya! Ne biçim hat bu!"
+one_way_audio,"Benim telefonumda garip bir sorun var. Birini aradığımda veya beni aradıklarında, karşıdaki kişi benim sesimi alabiliyor ama ben onların sesini hiç duyamıyorum. Sanki hoparlörüm bozuk gibi ama başka uygulamalarda ses geliyor. Sadece görüşmelerde oluyor bu. Çözüm bulun artık!"
+one_way_audio,"Ya ben birini arıyorum, karşı taraf beni duyuyo, alo falan diyo ama ben bir türlü onun sesini alamıyorum. Resmen tek taraflı görüşme yapıyorum. Kapatıp tekrar arayınca da aynı. Sinir oldum."
+call_quality,Alo alo! Sesiniz gidip geliyo ya! Ne anlıcam ben şimdi?!
+call_quality,"Görüşme yaparken ses sürekli takılıp takılıp geliyor, resmen robot gibi konuşuyor herkes. Bazen de tamamen kayboluyor birkaç saniyeliğine. Önemli konuşmalarda çok sıkıntı yaşıyorum, hiçbir şey anlaşılmıyor. Bu durum son zamanlarda çok arttı, acil bir çözüm lütfen."
+call_quality,"Yeter artık ya, biriyle konuşurken sürekli cızırtı var, ses bi geliyo bi gidiyo, ne dediğini anlamıyorum. Hattım mı kötü çekiyo, yoksa sizin şebeke mi sorunlu çözemedim. Çok mağdurum."
+voicemail_issue,"Sesli mesaj kutum açılmıyo! Biri mesaj bırakınca da haberim olmuyo, ne iş!"
+voicemail_issue,"Sesli posta servisime bir süredir ulaşamıyorum. Eskiden tuşlayarak dinleyebiliyordum ama şimdi hata veriyor. Ayrıca, birisi bana sesli mesaj bıraktığında bana bildirim gelmiyor ya da mesajlar kutuma düşmüyor gibi. Önemli çağrıları kaçırıyorum bu yüzden. Bir kontrol edebilir misiniz sistemi?"
+voicemail_issue,"Bana gelen sesli mesajları dinleyemiyorum, numarayı tuşlayınca hata veriyo. Ayrıca bana sesli mesaj bırakıldığına dair hiç bildirim almıyorum. Sanki servisim çalışmıyo gibi. Nasıl düzelticez bunu?"
+line_drop,"İnternet sürekli kopuyo, ışık da gidiyo geliyo! Delircem!"
+line_drop,"İnternet bağlantım gün içinde defalarca kesiliyor. Modemin üzerindeki DSL ışığı birden kırmızıya dönüyor ya da tamamen sönüyor, sonra birkaç dakika sonra tekrar gelip yeşil oluyor. Bu durum günde en az 10-15 kere oluyor, iş yapamıyorum, film izleyemiyorum. Alt yapı mı sorunlu, benim hattımda mı problem var anlamadım."
+line_drop,"Bağlantım durmadan kopuyo ya. Modemin üstündeki lamba da yanıp sönüyo, sonra tamamen gidiyo, sonra tekrar geliyo. Bi kere olsa neyse ama sürekli olunca insanı çıldırtıyo. Bi bakın şuna."
+no_internet,Sabah oldu hala internet yok! Ne iş yapacam ben şimdi?!
+no_internet,"Bu sabah uyandığımdan beri ev internetim tamamen kesik. Modemin ışıkları yanıyor gibi görünüyor ama hiçbir cihazım internete bağlanamıyor. Telefonumdan kontrol ettim, servis kesintisi görünmüyor ama bende internet yok. Lütfen bir an önce kontrol edip ne olduğunu bildirin."
+no_internet,"Ya dünden beri internetim gelmiyo, bi türlü bağlanmıyo. Modeme bakıyorum, kabloları kontrol ettim, bi sorun yok gibi ama tık yok. Ne oldu bu internete, bi el atsanız?"
+dns_failure,Hiçbir site açılmıyo! Kesin DNS ayarınız bozuk!
+dns_failure,"İnternet bağlantım var gibi görünüyor ama hiçbir web sitesine erişemiyorum. Tarayıcıda ""bu siteye ulaşılamıyor"" hatası alıyorum. Başka DNS sunucularını denediğimde sorun çözüldü ama kendi otomatik DNS'inizle çalışmıyor. Sanırım sizin sunucularda bir problem var, kontrol etmeniz gerekebilir."
+dns_failure,"İnternet var ama siteler açılmıyor, sürekli hata veriyo. Sanki bi DNS problemi var gibi geldi bana. Siz bi bakın isterseniz, benden kaynaklanmıyo gibi."
+intermittent_outage,İnternet sürekli gidip geliyo! Yeter artık!
+intermittent_outage,"Evdeki internet bağlantım gün içinde sürekli kopup geri geliyor. Bazen 5 dakika, bazen yarım saat gidiyor, sonra kendiliğinden geri geliyor. İş yaparken çok sıkıntı yaşıyorum, toplantılardan düşüyorum, bağlantı stabilliği sıfır. Bu durum son haftalarda çok arttı, kalıcı bir çözüm istiyorum."
+intermittent_outage,"Of ya, internetim sürekli kesilip duruyo. Bi an var, bi an yok. Günde kaç kere gittiğini sayamadım artık. Çok can sıkıcı bi durum, ne zaman düzelicek bu?"
+slow_download,İnternet hızım çok yavaş! Paketin hakkını vermiyorsunuz!
+slow_download,İnternet hız testlerinde indirme hızım taahhüt ettiğiniz paketin çok altında çıkıyor. 100 Mbps paket kullanıyorum ama hız testlerinde 20-30 Mbps'yi geçmiyor. Özellikle büyük dosyalar indirirken veya yayın izlerken sürekli takılıyor. Faturayı tam ödüyorum ama hizmeti alamıyorum. Lütfen bir kontrol edin.
+slow_download,Ne kadar yavaş bi internetim var ya. Diyorum ki 50 megabit paketi kullanıyorum ama hız testi yapınca 15 çıkıyo. Neden böyle? Ben hızlı internet için para veriyorum.
+peak_hour_slowdown,Akşam olunca internet çöküyo! Ya da düzeltin ya da para iadesi yapın!
+peak_hour_slowdown,"Özellikle akşam 7'den sonra internet hızım inanılmaz düşüyor. Gündüz her şey normal ama akşam olunca video izlemek, oyun oynamak imkansız hale geliyor. Sanırım yoğunluktan dolayı hatlar tıkanıyor. Bu durum her akşam tekrarlıyor, çözülmesi lazım artık."
+peak_hour_slowdown,"Ya her akşam aynı sorun! İşten geliyorum, film izleyim diyorum internet sürünüyo, bi şey açılmıyo. Herkes eve gelince mi böyle oluyo anlamadım, ama çok sinir bozucu."
+slow_upload,Dosya yükleyemiyorum! Upload hızınız rezalet!
+slow_upload,"İnternetimin indirme hızı fena değil ama dosya yüklerken resmen çile çekiyorum. Küçük bir fotoğrafı bile buluta yüklemek dakikalar sürüyor, büyük dosyaları hiç saymıyorum bile. Yükleme hızım olması gerekenin çok altında, işim gereği sık sık dosya yüklemem gerekiyor ve bu durum beni çok zorluyor."
+slow_upload,"Resmen resim yükleyemiyorum internete, upload hızım çok yavaş. Bi dosya yollamam gerekiyo, kaç saattir bekliyorum. Bu kadar kötü mü olur ya?"
+bandwidth_throttling,Akşamları internetimi kısıyosunuz! Biliyorum ben bunu!
+bandwidth_throttling,"Fark ettim ki özellikle akşam saatlerinde, internet kullanımım belirli bir seviyeye geldiğinde ya da belirli sitelere girdiğimde hızım aniden düşüyor. Sanki bilerek hızımı düşürüyorsunuz gibi hissediyorum. Paketin limitlerine ulaşmadığım halde bu durum oluyor. Bu konuda şeffaf olmanızı ve durumu açıklamanızı bekliyorum."
+bandwidth_throttling,"Ya akşam olunca sanki internetimi bilerek yavaşlatıyorsunuz gibi geliyo bana. Gündüz cayır cayır çalışıyo, akşam olunca birden yavaşlıyo. Kısıtlama mı uyguluyorsunuz ne yapıyorsunuz?"
+sim_activation,Yeni SIM kartım çalışmıyo! Açın şunu hemen!
+sim_activation,"Yeni aldığım SIM kartı taktım, üzerinden 24 saatten fazla geçti ama hala aktif olmadı. Telefonum ""SIM yok"" hatası veriyor ya da şebekeye kayıt olmuyor. Müşteri hizmetlerini aradım, bir sorun görünmediğini söylediler ama kart çalışmıyor. Acilen etkinleştirilmesini talep ediyorum."
+sim_activation,"Yeni SIM kart aldım, taktım telefonuma ama bi türlü aktifleşmedi. Ne arama yapabiliyorum ne mesaj gönderebiliyorum. Kaç saattir bekliyorum, yok. Ne yapmam lazım?"
+device_unlock,Telefonumun kilidini açın! Başka operatöre geçicem!
+device_unlock,"Taahhüdüm bittiği için başka bir operatöre geçiş yapmak istiyorum ancak eski cihazımın üzerinde operatör kilidi bulunuyor. Bu kilidin kaldırılmasını talep ediyorum ki yeni SIM kartımı kullanabileyim. Gerekli evrakları sağlayabilirim, lütfen yardımcı olun."
+device_unlock,"Telefonumun operatör kilidini açtırmak istiyorum. Sözleşmem bitti, başka bir hatta geçicem ama telefonum kilitliymiş. Ne yapmam gerekiyo bunun için?"
+esim_setup,"Bu nedir ya?! E-sim kurcaz diye ugrasiyorum bi saattir, kod okumuyor. Deliricem simdi."
+esim_setup,"Merhaba, yeni eSIM'imi aktive etmeye calisiyorum ancak surekli sorun yasiyorum. Telefonumla QR kodu okutmaya calistigimda hicbir sekilde tepki vermiyor, baska bir telefonda da denedim sonuc ayni. Kurulumu tamamlayamadigim icin hattimi kullanamiyorum. Bir cozum bulmaniz mumkun mu?"
+esim_setup,E-sim gecmek istedim ama sanirim hata yaptim. Karekod okuyucu hicbir seyi algilamiyo. Bosuna mi ugrasiyorum ben simdi? Yardim lazim acil.
+sim_damaged,"SIM kartim bozuldu, telefon gormuyor. Ne yapicaz simdi?!"
+sim_damaged,"Iyi gunler, kullandigim telefon hattinin fiziksel karti sanirim islevini yitirdi. Telefonuma taktigimda ""SIM yok"" hatasi veriyor ve hicbir sekilde ag baglantisi kuramiyorum. Daha once sorun yoktu, birden bire oldu. Yeni bir kart edinmem gerekiyor sanirim, nasil bir yol izlemeliyim?"
+sim_damaged,"Yahu benim cip kart bozuldu galiba. Telefonum okumuyor, surekli ""sim kart takin"" diyo. Hattim iptal mi oldu yoksa?"
+roaming_not_working,"Almanya'dayim, hattim calismiyor! Neden boyle?!"
+roaming_not_working,"Merhaba, su an X ulkesindeyim ve hattim tamamen kapali durumda. Ne arama yapabiliyorum ne de internete girebiliyorum. Yurtdisi paketi almistim, acik olmasi gerekiyordu. Acil durumlar icin cok zor durumda kaldim. Lutfen kontrol eder misiniz, neden boyle bir sorun yasiyorum?"
+roaming_not_working,"Tatildeyim yunanistan'da, telefonum sanki kapali gibi. Cekmiyor hic. Normalde calismasi lazim degil mi? Internete falan giremiyorum."
+roaming_activation,Yurt disi paketi acilmiyor! Ne bicim is bu?!
+roaming_activation,"Iyi gunler, yurt disina cikacagim icin bir haftadir ugrasiyorum yurt disi hizmetlerimi aktive etmek icin. Müşteri temsilcileriyle konustum, uygulamadan denedim ama bir turlu olmuyor. Sürekli hata aliyorum ya da acilmiyor diyorlar. Yurt disina ciktigimda magdur olmak istemiyorum, lutfen yardimci olun."
+roaming_activation,"Ya yurt disina cikicam diye bu roaming'i acmaya calisiyom ama olmuyo. Uygulamadan denedim, web sitesinden denedim, yok. Bir turlu acamadim su yurt disi ozelligini."
+roaming_charges,Bu ne fatura ya?! Yurtdisi kullanimina bu kadar para yazilmaz!
+roaming_charges,"Merhaba, son faturama baktigimda yurt disi kullanimi icin akil almaz bir mebla yansitildigini gordum. Ben paketim dahilinde belli bir limitim oldugunu saniyordum ya da bana bu konuda dogru bilgi verilmedi. Bu kadar yuksek bir ucret odemem mumkun degil, lutfen bu durumu inceleyin ve yanlisligin duzeltilmesini talep ediyorum."
+roaming_charges,"Inanamiyorum! Yurtdisinda kullandim az bisey, bi baktim faturama binlerce lira gelmis. Nasil olur boyle bi sey? Soylediginiz paket buydu sanmistim."
+router_malfunction,Modem kendi kendine kapaniyor aciliyor surekli! Artik yeter!
+router_malfunction,"Iyi gunler, evdeki modemimde son zamanlarda ciddi bir problem var. Hicbir sey yapmadigim halde kendiliginden kapanip tekrar aciliyor, bu da internet baglantimi surekli kesintiye ugratiyor. Isim varken ya da film izlerken cok rahatsiz edici oluyor. Sanirim bir arızası var, kontrol etmenizi rica ediyorum."
+router_malfunction,Benim internet kutusu durup dururken reset atiyo. Isiklar falan gidiyo geliyo surekli. Sinir bozucu olmaya basladi artik.
+faulty_cable,Sizin verdiginiz kablo bozuk! Kirmizi isik yaniyor surekli!
+faulty_cable,"Merhaba, internet kurulumundan sonra modemdeki baglanti isigi surekli kirmizi yaniyor. Teknisyenin taktigini dusundugum fiber kabloda bir sorun oldugundan supheleniyorum. Hicbir sekilde baglanti kuramiyorum. Lutfen gelip kontrol edip, gerekirse kabloyu degistirmenizi rica ediyorum."
+faulty_cable,Ya bu internet kablosu bozuk heralde. Modemdeki isiklar hep kirmizi yaniyo. Bi turlu internet gelmedi eve.
+modem_overheating,Modem yaniyor resmen! Internet kesiliyo surekli!
+modem_overheating,"Iyi gunler, modemim cok fazla isiniyor, el degdirilmeyecek kadar sicak oluyor. Bu durumdan sonra da genellikle internet baglantisi kopuyor ve bir sure gelmiyor. Sanirim icinde bir problem var. Cihazin degistirilmesini talep ediyorum, boyle giderse bozulacak ya da daha ciddi sorunlara yol acacak."
+modem_overheating,Benim modem cayir cayir yaniyo sonra internet gidiyo. Fan falan mi yok bunda? Boyle kullanilmaz ki.
+firmware_issue,Guncelledikten sonra modem cortladi! Internet yok!
+firmware_issue,"Merhaba, gecen hafta modemime otomatik bir yazilim guncellemesi yapildigini gordum. O gunden beri internetim cok yavas, ara sira tamamen kesiliyor ve modem surekli takiliyor. Guncellemeden once hicbir sorun yoktu. Eski yazilima donmek ya da bu sorunu gidermek icin ne yapabiliriz?"
+firmware_issue,"Ya bu internet kutusu kendi kendini guncelledi, ondan sonra sapitti. Eskisi gibi hizli degil, durup dururken gidiyo internet. Guncellemeyeydi keske."
+delayed_installation,Kurulum randevum kacinci kez iptal oldu ya?! Yeter!
+delayed_installation,"Iyi gunler, yeni internet baglantim icin randevu almistim ancak maalesef ucuncu kez randevum ertelendi. Her seferinde evde bekliyorum ama kimse gelmiyor ya da son dakika haber veriliyor. Bu durum programimi cok aksatiyor ve magdur oluyorum. Lutfen bu sefer kesin bir tarih verin ve kurulumu gerceklestirin."
+delayed_installation,"Internet baglatcam diye kac kere randevu aldik, her seferinde bi bahane. Yok teknisyen gelemedi, yok is yogunlugu. Ne zaman baglanacak bu internet benim evime?"
+faulty_setup,Kurulum yapildi ama internet calismiyor! Ne is bu?!
+faulty_setup,"Merhaba, teknisyenler gelip internet kurulumunu tamamladilar ancak maalesef modemde isiklar yansa da baglanti bir turlu gelmedi. Hatta arayuzune bile giremiyoruz. Teknisyen gittikten sonra fark ettim. Simdi ne yapmamiz gerekiyor, tekrar mi gelmeleri lazim?"
+faulty_setup,"Abi geldiler, kurdular ettiler, gittiler. Ama internet yok! Modem calisiyo gibi ama baglanti kurulmuyo hic. Bozuk mu kurdular acaba?"
+relocation_request,Tasiniyorum interneti acil tasiyin yeni eve!
+relocation_request,"Iyi gunler, yakin zamanda yeni bir adrese tasinma durumum var ve mevcut internet hizmetimin yeni evime aktarilmasini talep ediyorum. Bu islemi nasil baslatabilirim ve ne kadar surede tamamlanir? Herhangi bir kesinti yasamamak icin onceden bilgi almak istiyorum."
+relocation_request,Ev degistiriyorum ben. Interneti de yeni adrese gecirmeniz lazim. Ne yapmam gerekiyo bunun icin? Bir an once olsun istiyorum.
+technician_no_show,Bekledim bekledim gelen giden yok! Teknisyen neden gelmedi?!
+technician_no_show,"Merhaba, bugun saat X ile Y arasi icin teknisyen randevum vardi. Tum gun evde bekledim ancak maalesef randevu saatim gecmesine ragmen hicbir teknisyen gelmedi ve herhangi bir bilgilendirme de yapilmadi. Bütün planlarim alt ust oldu. Bu sorumsuzluktan dolayi magdur oldum. Ne zaman geleceksiniz ya da tekrar randevu mu almam gerekiyor?"
+technician_no_show,"Ya bu ne bicim is? Randevu verdiniz, saatini soylediniz. Ben butun gun evde oturdum, teknisyen gelecekti diye. Kimse gelmedi. Aradi bile. Simdi ne olacak?"

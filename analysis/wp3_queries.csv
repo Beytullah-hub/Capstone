@@ -1,0 +1,79 @@
+first_msg,n_subs,freq,sub
+Bu konuda sizinle ucuncu kez iletisime geciyorum. Faturam abone oldugum paketten farkli bir paket gosteriyor.,1,102555,plan_mismatch
+"Bu konuda sizinle ucuncu kez iletisime geciyorum. Gecen ay iki kez ucret kesildi, iade talep ediyorum.",1,102331,refund_request
+Bu konuda sizinle ucuncu kez iletisime geciyorum. Bu ay anlastigimiz paketten cok daha fazla ucret kesildi.,1,101384,overcharge
+Bu konuda sizinle ucuncu kez iletisime geciyorum. Faturamda kimsenin aciklayamadigi beklenmeyen bir ucret var.,1,101284,unexpected_fee
+"Bu konuda sizinle ucuncu kez iletisime geciyorum. Mobil veri baglantim hic calismiyor, internete giremiyorum.",1,58472,no_data
+Bu konuda sizinle ucuncu kez iletisime geciyorum. Kotami doldurmadigim halde internetim kesildi.,1,58452,data_limit_exceeded
+"Bu konuda sizinle ucuncu kez iletisime geciyorum. Telefonumu modem olarak kullanamiyorum, baglanti paylasilmiyor.",1,58291,tethering_issue
+"Bu konuda sizinle ucuncu kez iletisime geciyorum. Mobil internet inanilmaz yavas, sayfalar acilmiyor.",1,58031,slow_data
+"Bu konuda sizinle ucuncu kez iletisime geciyorum. Telefonumda hic cekmiyor, hicbir sekilde sebeke bulamiyorum.",1,53253,no_signal
+Bu konuda sizinle ucuncu kez iletisime geciyorum. Ev veya is yeri icinde sinyal neredeyse hic yok.,1,53116,indoor_coverage
+"Bu konuda sizinle ucuncu kez iletisime geciyorum. Sinyal cok zayif, surekli tek cizgi gosteriyor.",1,52937,weak_signal
+Bu konuda sizinle ucuncu kez iletisime geciyorum. Gorusme sirasinda aramalarim surekli kesiliyor.,1,52413,dropped_calls
+Faturamda kimsenin aciklayamadigi beklenmeyen bir ucret var.,1,44067,unexpected_fee
+Faturam abone oldugum paketten farkli bir paket gosteriyor.,1,44045,plan_mismatch
+Bu ay anlastigimiz paketten cok daha fazla ucret kesildi.,1,43923,overcharge
+"Gecen ay iki kez ucret kesildi, iade talep ediyorum.",1,43453,refund_request
+"Bu konuda sizinle ucuncu kez iletisime geciyorum. Hicbir numarayi arayamiyorum, cagri baslamiyor.",1,40061,cannot_make_calls
+Bu konuda sizinle ucuncu kez iletisime geciyorum. Sesli mesaj kutuma erisemiyorum ve mesajlarim gelmiyor.,1,39745,voicemail_issue
+Bu konuda sizinle ucuncu kez iletisime geciyorum. Gorusmelerde ses surekli kesik kesik ve anlasilmiyor.,1,39670,call_quality
+Bu konuda sizinle ucuncu kez iletisime geciyorum. Aramalarda karsi taraf beni duyuyor ama ben onu duymuyorum.,1,39601,one_way_audio
+"Bu konuda sizinle ucuncu kez iletisime geciyorum. Siteler acilmiyor, sizin tarafta DNS sorunu var gibi.",1,36762,dns_failure
+Bu konuda sizinle ucuncu kez iletisime geciyorum. Bu sabahtan beri internetim hic gelmiyor.,1,36554,no_internet
+Bu konuda sizinle ucuncu kez iletisime geciyorum. Internetim gun icinde defalarca kesiliyor.,1,36545,intermittent_outage
+Bu konuda sizinle ucuncu kez iletisime geciyorum. Hat surekli dusuyor ve modemdeki isik sonuyor.,1,36393,line_drop
+Bu konuda sizinle ucuncu kez iletisime geciyorum. Her aksam yogun saatlerde baglanti surunuyor.,1,28761,peak_hour_slowdown
+Bu konuda sizinle ucuncu kez iletisime geciyorum. Indirme hizim odedigim paketin cok altinda.,1,28565,slow_download
+Bu konuda sizinle ucuncu kez iletisime geciyorum. Aksamlari hizimin kisitlandigini dusunuyorum.,1,28397,bandwidth_throttling
+"Bu konuda sizinle ucuncu kez iletisime geciyorum. Dosya yuklemek sonsuza kadar suruyor, upload hizi cok dusuk.",1,28206,slow_upload
+"Telefonumu modem olarak kullanamiyorum, baglanti paylasilmiyor.",1,25214,tethering_issue
+Kotami doldurmadigim halde internetim kesildi.,1,24980,data_limit_exceeded
+"Mobil veri baglantim hic calismiyor, internete giremiyorum.",1,24880,no_data
+"Mobil internet inanilmaz yavas, sayfalar acilmiyor.",1,24631,slow_data
+"Telefonumda hic cekmiyor, hicbir sekilde sebeke bulamiyorum.",1,22812,no_signal
+"Sinyal cok zayif, surekli tek cizgi gosteriyor.",1,22758,weak_signal
+Gorusme sirasinda aramalarim surekli kesiliyor.,1,22739,dropped_calls
+Ev veya is yeri icinde sinyal neredeyse hic yok.,1,22662,indoor_coverage
+"Bu konuda sizinle ucuncu kez iletisime geciyorum. eSIM kurulumunu tamamlayamiyorum, QR kod calismiyor.",1,21286,esim_setup
+Bu konuda sizinle ucuncu kez iletisime geciyorum. Yeni SIM kartim bir turlu aktif olmadi.,1,21013,sim_activation
+Bu konuda sizinle ucuncu kez iletisime geciyorum. Cihazimin operator kilidinin kaldirilmasini istiyorum.,1,20962,device_unlock
+"Bu konuda sizinle ucuncu kez iletisime geciyorum. SIM kartim arizalandi, telefon karti tanimiyor.",1,20960,sim_damaged
+Bu konuda sizinle ucuncu kez iletisime geciyorum. Yurtdisi kullanimi icin asiri yuksek ucret yansitildi.,1,17697,roaming_charges
+Bu konuda sizinle ucuncu kez iletisime geciyorum. Yurtdisi kullanimini bir turlu acturamadim.,1,17658,roaming_activation
+Bu konuda sizinle ucuncu kez iletisime geciyorum. Yurtdisindayim ama hatim hic calismiyor.,1,17584,roaming_not_working
+"Bu konuda sizinle ucuncu kez iletisime geciyorum. Verdiginiz kablo arizali sanirim, isiklar kirmizi yaniyor.",1,17217,faulty_cable
+"Hicbir numarayi arayamiyorum, cagri baslamiyor.",1,17201,cannot_make_calls
+Aramalarda karsi taraf beni duyuyor ama ben onu duymuyorum.,1,17121,one_way_audio
+Gorusmelerde ses surekli kesik kesik ve anlasilmiyor.,1,17092,call_quality
+Sesli mesaj kutuma erisemiyorum ve mesajlarim gelmiyor.,1,17073,voicemail_issue
+Bu konuda sizinle ucuncu kez iletisime geciyorum. Modemim kendi kendine surekli yeniden basliyor.,1,17043,router_malfunction
+Bu konuda sizinle ucuncu kez iletisime geciyorum. Modem asiri isiniyor ve sonra baglanti kopuyor.,1,17010,modem_overheating
+Bu konuda sizinle ucuncu kez iletisime geciyorum. Son yazilim guncellemesinden sonra modem duzgun calismiyor.,1,16845,firmware_issue
+Hat surekli dusuyor ve modemdeki isik sonuyor.,1,15741,line_drop
+Bu sabahtan beri internetim hic gelmiyor.,1,15670,no_internet
+"Siteler acilmiyor, sizin tarafta DNS sorunu var gibi.",1,15589,dns_failure
+Internetim gun icinde defalarca kesiliyor.,1,15431,intermittent_outage
+Indirme hizim odedigim paketin cok altinda.,1,12277,slow_download
+Her aksam yogun saatlerde baglanti surunuyor.,1,12264,peak_hour_slowdown
+"Dosya yuklemek sonsuza kadar suruyor, upload hizi cok dusuk.",1,12129,slow_upload
+Aksamlari hizimin kisitlandigini dusunuyorum.,1,12062,bandwidth_throttling
+Yeni SIM kartim bir turlu aktif olmadi.,1,9315,sim_activation
+Cihazimin operator kilidinin kaldirilmasini istiyorum.,1,9223,device_unlock
+"eSIM kurulumunu tamamlayamiyorum, QR kod calismiyor.",1,9115,esim_setup
+"SIM kartim arizalandi, telefon karti tanimiyor.",1,9102,sim_damaged
+"Bu konuda sizinle ucuncu kez iletisime geciyorum. Tasiniyorum, internet hizmetimin yeni adrese tasinmasini istiyorum.",1,9095,relocation_request
+Bu konuda sizinle ucuncu kez iletisime geciyorum. Teknisyen kurulumu yapti ama baglanti hic calismadi.,1,9077,faulty_setup
+Bu konuda sizinle ucuncu kez iletisime geciyorum. Kurulum randevum defalarca ertelendi.,1,9024,delayed_installation
+Bu konuda sizinle ucuncu kez iletisime geciyorum. Randevuma ragmen teknisyen hic gelmedi.,1,9006,technician_no_show
+Yurtdisindayim ama hatim hic calismiyor.,1,7615,roaming_not_working
+Yurtdisi kullanimini bir turlu acturamadim.,1,7577,roaming_activation
+Yurtdisi kullanimi icin asiri yuksek ucret yansitildi.,1,7557,roaming_charges
+Modemim kendi kendine surekli yeniden basliyor.,1,7342,router_malfunction
+"Verdiginiz kablo arizali sanirim, isiklar kirmizi yaniyor.",1,7326,faulty_cable
+Modem asiri isiniyor ve sonra baglanti kopuyor.,1,7210,modem_overheating
+Son yazilim guncellemesinden sonra modem duzgun calismiyor.,1,7190,firmware_issue
+Kurulum randevum defalarca ertelendi.,1,4028,delayed_installation
+Teknisyen kurulumu yapti ama baglanti hic calismadi.,1,3935,faulty_setup
+"Tasiniyorum, internet hizmetimin yeni adrese tasinmasini istiyorum.",1,3896,relocation_request
+Randevuma ragmen teknisyen hic gelmedi.,1,3844,technician_no_show

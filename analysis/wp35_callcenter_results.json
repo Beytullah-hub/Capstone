@@ -1,0 +1,28 @@
+{
+ "monthly_volume": {
+  "A": 13405.666666666666,
+  "B": 23454.5,
+  "C": 5750.833333333334
+ },
+ "deflection_rates": {
+  "A": 0.5,
+  "B": 0.25,
+  "C": 0.0
+ },
+ "deflected_per_month": 12566.458333333332,
+ "scenarios": [
+  {
+   "cost_per_contact": 10,
+   "monthly_saving": 125664.58333333331
+  },
+  {
+   "cost_per_contact": 15,
+   "monthly_saving": 188496.87499999997
+  },
+  {
+   "cost_per_contact": 25,
+   "monthly_saving": 314161.4583333333
+  }
+ ],
+ "monthly_revenue_2025": 4821918.2662090035
+}

@@ -1,0 +1,75 @@
+{
+ "assumptions": {
+  "save_rate": 0.22,
+  "remain_months": 25.0,
+  "cost": "5 + 0.10*fatura"
+ },
+ "risk_sorted": [
+  {
+   "kapasite": "top %5",
+   "aranan_kisi_ay": 4064,
+   "yakalanan_churn": 4727,
+   "recall": 0.294,
+   "riskteki_aylik_fatura": 50275,
+   "kurtarilan_LTV_net": 234349
+  },
+  {
+   "kapasite": "top %10",
+   "aranan_kisi_ay": 8128,
+   "yakalanan_churn": 7173,
+   "recall": 0.446,
+   "riskteki_aylik_fatura": 63881,
+   "kurtarilan_LTV_net": 277526
+  },
+  {
+   "kapasite": "top %15",
+   "aranan_kisi_ay": 12192,
+   "yakalanan_churn": 9514,
+   "recall": 0.592,
+   "riskteki_aylik_fatura": 87869,
+   "kurtarilan_LTV_net": 367846
+  },
+  {
+   "kapasite": "top %20",
+   "aranan_kisi_ay": 16257,
+   "yakalanan_churn": 10408,
+   "recall": 0.648,
+   "riskteki_aylik_fatura": 110305,
+   "kurtarilan_LTV_net": 441115
+  }
+ ],
+ "ev_sorted": [
+  {
+   "kapasite": "top %5",
+   "aranan_kisi_ay": 4064,
+   "yakalanan_churn": 3682,
+   "recall": 0.229,
+   "riskteki_aylik_fatura": 70114,
+   "kurtarilan_LTV_net": 319228
+  },
+  {
+   "kapasite": "top %10",
+   "aranan_kisi_ay": 8128,
+   "yakalanan_churn": 6826,
+   "recall": 0.425,
+   "riskteki_aylik_fatura": 92582,
+   "kurtarilan_LTV_net": 406050
+  },
+  {
+   "kapasite": "top %15",
+   "aranan_kisi_ay": 12192,
+   "yakalanan_churn": 9355,
+   "recall": 0.582,
+   "riskteki_aylik_fatura": 105911,
+   "kurtarilan_LTV_net": 448128
+  },
+  {
+   "kapasite": "top %20",
+   "aranan_kisi_ay": 16257,
+   "yakalanan_churn": 10398,
+   "recall": 0.647,
+   "riskteki_aylik_fatura": 110593,
+   "kurtarilan_LTV_net": 440917
+  }
+ ]
+}

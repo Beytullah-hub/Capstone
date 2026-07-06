@@ -1,0 +1,58 @@
+
+============================================================================
+AGENT COPILOT  |  musteri #33191  |  Kasim 2025
+============================================================================
+MUSTERI MESAJI : Yurtdisi kullanimi icin asiri yuksek ucret yansitildi.
+GERCEK ETIKET  : roaming / roaming_charges
+
+CHURN RISKI    : 33.2%  ->  ONERI: VIP kanalina aktar + jest teklif et
+
+GETIRILEN DOKUMANLAR (top-3):
+  1. DOC000725  [roaming_charges]  "Roaming Ucretleri"
+  2. DOC000388  [roaming_charges]  "Roaming Ucretleri"
+  3. DOC000136  [roaming_charges]  "Roaming Ucretleri"
+
+TASLAK YANIT (gemini-2.5-flash, dokumana dayali):
+Merhaba,
+
+Yurtdışı kullanımınız için yansıtılan yüksek ücretle ilgili endişenizi anlıyoruz. Bu durumu netleştirmek ve çözüm bulmak adına, lütfen öncelikle uygulamamızı güncel surume yükseltin. Ardından, fatura detaylarınızı hesabım sayfasından detaylıca inceleyerek şebeke ayarlarınızı sıfırlamanızı öneririz. Son olarak, sinyal seviyenizi farklı bir konumda test etmeniz de faydalı olacaktır.
+
+
+============================================================================
+AGENT COPILOT  |  musteri #144615  |  Kasim 2025
+============================================================================
+MUSTERI MESAJI : Bu konuda sizinle ucuncu kez iletisime geciyorum. Gorusme sirasinda aramalarim surekli kesiliyor.
+GERCEK ETIKET  : coverage / dropped_calls
+
+CHURN RISKI    : 12.8%  ->  ONERI: cozum sonrasi jest dusun
+
+GETIRILEN DOKUMANLAR (top-3):
+  1. DOC000537  [dropped_calls]  "Cagri Dusmesi"
+  2. DOC000069  [dropped_calls]  "Cagri Dusmesi"
+  3. DOC000490  [dropped_calls]  "Cagri Dusmesi"
+
+TASLAK YANIT (gemini-2.5-flash, dokumana dayali):
+Merhaba, görüşmelerinizin sürekli kesilmesi nedeniyle üçüncü kez bizimle iletişime geçtiğinizi anlıyorum ve bu durum için üzgünüm.
+
+Sorununuzu çözmek adına, lütfen öncelikle cihazınızı kapatıp yeniden başlatmayı deneyin. Ardından, modeminizin kablolarını kontrol etmenizi, kullandığınız uygulamayı güncel sürüme yükseltmenizi ve şebeke ayarlarınızı sıfırlamanızı rica ederiz. Bu adımların sorununuzu gidermesini umuyoruz.
+
+
+============================================================================
+AGENT COPILOT  |  musteri #100767  |  Kasim 2025
+============================================================================
+MUSTERI MESAJI : Bu konuda sizinle ucuncu kez iletisime geciyorum. Telefonumu modem olarak kullanamiyorum, baglanti paylasilmiyor.
+GERCEK ETIKET  : data / tethering_issue
+
+CHURN RISKI    : 0.1%  ->  ONERI: standart akis yeterli
+
+GETIRILEN DOKUMANLAR (top-3):
+  1. DOC000174  [tethering_issue]  "Tethering Sorunu"
+  2. DOC000858  [tethering_issue]  "Tethering Sorunu"
+  3. DOC000557  [tethering_issue]  "Tethering Sorunu"
+
+TASLAK YANIT (gemini-2.5-flash, dokumana dayali):
+Merhaba, telefonunuzu modem olarak kullanamama konusunda üçüncü kez yaşadığınız bu sorun için üzgünüz.
+
+İlgili çözüm dokümanımıza göre, öncelikle cihazınızı kapatıp yeniden başlatmanızı ve ardından şebeke ayarlarınızı sıfırlamanızı rica ederiz. Ayrıca, hesabınızdan fatura detaylarınızı kontrol etmeniz ve SIM kartınızı çıkarıp tekrar takmanız da sorunu çözebilir.
+
+Bu adımları denedikten sonra durum devam ederse lütfen tekrar iletişime geçin.
